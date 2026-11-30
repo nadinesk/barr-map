@@ -1,0 +1,1377 @@
+{
+  "generated": "2026-11-30",
+  "note": "Written by scripts/fetch-images.mjs. Images only for works the museum marks public domain. \"representatives\" are one picture per node: a listed work, or another public-domain work by a listed artist.",
+  "works": [
+    {
+      "node": "japan",
+      "title": "The Great Wave off Kanagawa",
+      "artist": "Hokusai",
+      "date": "c. 1831",
+      "status": "not-found"
+    },
+    {
+      "node": "japan",
+      "title": "Sudden Shower over Shin-Ōhashi Bridge",
+      "artist": "Hiroshige",
+      "date": "1857",
+      "status": "image",
+      "source": "Art Institute of Chicago",
+      "url": "https://www.artic.edu/artworks/64447",
+      "museumTitle": "Sudden Shower over Shin Ohashi Bridge and Atake (Ohashi Atake no yudachi), from the series \"One Hundred Famous Views of Edo (Meisho Edo hyakkei)\"",
+      "museumArtist": "Utagawa Hiroshige",
+      "museumDate": "1857",
+      "image": "https://www.artic.edu/iiif/2/7e3923a9-e254-8d3f-b377-68d86f6083df/full/843,/0/default.jpg",
+      "credit": "Art Institute of Chicago, public domain"
+    },
+    {
+      "node": "vangogh",
+      "title": "The Starry Night",
+      "artist": "Van Gogh",
+      "date": "1889",
+      "status": "not-found"
+    },
+    {
+      "node": "vangogh",
+      "title": "Sunflowers",
+      "artist": "Van Gogh",
+      "date": "1888",
+      "status": "not-found"
+    },
+    {
+      "node": "vangogh",
+      "title": "Wheatfield with Crows",
+      "artist": "Van Gogh",
+      "date": "1890",
+      "status": "not-found"
+    },
+    {
+      "node": "gauguin",
+      "title": "Vision After the Sermon",
+      "artist": "Gauguin",
+      "date": "1888",
+      "status": "not-found"
+    },
+    {
+      "node": "gauguin",
+      "title": "Breton Women in the Meadow",
+      "artist": "Bernard",
+      "date": "1888",
+      "status": "not-found"
+    },
+    {
+      "node": "gauguin",
+      "title": "Where Do We Come From? What Are We? Where Are We Going?",
+      "artist": "Gauguin",
+      "date": "1897–98",
+      "status": "not-found"
+    },
+    {
+      "node": "cezanne",
+      "title": "Mont Sainte-Victoire (series)",
+      "artist": "Cézanne",
+      "date": "c. 1882–1906",
+      "status": "image",
+      "source": "The Metropolitan Museum of Art",
+      "url": "https://www.metmuseum.org/art/collection/search/435878",
+      "museumTitle": "Mont Sainte-Victoire",
+      "museumArtist": "Paul Cézanne",
+      "museumDate": "ca. 1902–6",
+      "image": "https://images.metmuseum.org/CRDImages/ep/web-large/77J_045R2M.jpg",
+      "credit": "The Metropolitan Museum of Art, public domain"
+    },
+    {
+      "node": "cezanne",
+      "title": "The Card Players (series)",
+      "artist": "Cézanne",
+      "date": "1890s",
+      "status": "image",
+      "source": "The Metropolitan Museum of Art",
+      "url": "https://www.metmuseum.org/art/collection/search/435868",
+      "museumTitle": "The Card Players",
+      "museumArtist": "Paul Cézanne",
+      "museumDate": "1890–92",
+      "image": "https://images.metmuseum.org/CRDImages/ep/web-large/DP231550.jpg",
+      "credit": "The Metropolitan Museum of Art, public domain"
+    },
+    {
+      "node": "cezanne",
+      "title": "The Large Bathers",
+      "artist": "Cézanne",
+      "date": "1898–1905",
+      "status": "not-found"
+    },
+    {
+      "node": "seurat",
+      "title": "A Sunday on La Grande Jatte",
+      "artist": "Seurat",
+      "date": "1884–86",
+      "status": "image",
+      "source": "Art Institute of Chicago",
+      "url": "https://www.artic.edu/artworks/27992",
+      "museumTitle": "A Sunday on La Grande Jatte — 1884",
+      "museumArtist": "Georges Seurat",
+      "museumDate": "1884–86, border added 1888–89",
+      "image": "https://www.artic.edu/iiif/2/2d484387-2509-5e8e-2c43-22f9981972eb/full/843,/0/default.jpg",
+      "credit": "Art Institute of Chicago, public domain"
+    },
+    {
+      "node": "seurat",
+      "title": "Le Chahut",
+      "artist": "Seurat",
+      "date": "1889–90",
+      "status": "not-found"
+    },
+    {
+      "node": "seurat",
+      "title": "Portrait of Félix Fénéon",
+      "artist": "Signac",
+      "date": "1890",
+      "status": "not-found"
+    },
+    {
+      "node": "redon",
+      "title": "The Smiling Spider",
+      "artist": "Redon",
+      "date": "1881",
+      "status": "not-found"
+    },
+    {
+      "node": "redon",
+      "title": "Ophelia among the Flowers",
+      "artist": "Redon",
+      "date": "c. 1905–08",
+      "status": "not-found"
+    },
+    {
+      "node": "redon",
+      "title": "The Cyclops",
+      "artist": "Redon",
+      "date": "c. 1914",
+      "status": "not-found"
+    },
+    {
+      "node": "rousseau",
+      "title": "Surprised!",
+      "artist": "Rousseau",
+      "date": "1891",
+      "status": "not-found"
+    },
+    {
+      "node": "rousseau",
+      "title": "The Sleeping Gypsy",
+      "artist": "Rousseau",
+      "date": "1897",
+      "status": "not-found"
+    },
+    {
+      "node": "rousseau",
+      "title": "The Dream",
+      "artist": "Rousseau",
+      "date": "1910",
+      "status": "not-found"
+    },
+    {
+      "node": "neareast",
+      "title": "Shahnameh of Shah Tahmasp",
+      "artist": "Safavid court artists",
+      "date": "c. 1520s–30s",
+      "status": "skipped",
+      "reason": "no single named artist to match on"
+    },
+    {
+      "node": "neareast",
+      "title": "Ardabil Carpet",
+      "artist": "Safavid Iran",
+      "date": "1539–40",
+      "status": "skipped",
+      "reason": "no single named artist to match on"
+    },
+    {
+      "node": "african",
+      "title": "Fang reliquary guardian figure (byeri)",
+      "artist": "Fang peoples, Gabon",
+      "date": "19th century",
+      "status": "skipped",
+      "reason": "no single named artist to match on"
+    },
+    {
+      "node": "african",
+      "title": "Les Demoiselles d'Avignon (shows the influence)",
+      "artist": "Picasso",
+      "date": "1907",
+      "status": "not-found"
+    },
+    {
+      "node": "fauvism",
+      "title": "Woman with a Hat",
+      "artist": "Matisse",
+      "date": "1905",
+      "status": "not-found"
+    },
+    {
+      "node": "fauvism",
+      "title": "The Joy of Life",
+      "artist": "Matisse",
+      "date": "1905–06",
+      "status": "not-found"
+    },
+    {
+      "node": "fauvism",
+      "title": "Charing Cross Bridge",
+      "artist": "Derain",
+      "date": "1906",
+      "status": "not-found"
+    },
+    {
+      "node": "cubism",
+      "title": "Les Demoiselles d'Avignon",
+      "artist": "Picasso",
+      "date": "1907",
+      "status": "not-found"
+    },
+    {
+      "node": "cubism",
+      "title": "Violin and Candlestick",
+      "artist": "Braque",
+      "date": "1910",
+      "status": "not-found"
+    },
+    {
+      "node": "cubism",
+      "title": "Still Life with Chair Caning",
+      "artist": "Picasso",
+      "date": "1912",
+      "status": "not-found"
+    },
+    {
+      "node": "expressionism",
+      "title": "Street, Dresden",
+      "artist": "Kirchner",
+      "date": "1908",
+      "status": "not-found"
+    },
+    {
+      "node": "expressionism",
+      "title": "The Large Blue Horses",
+      "artist": "Marc",
+      "date": "1911",
+      "status": "not-found"
+    },
+    {
+      "node": "expressionism",
+      "title": "Composition VII",
+      "artist": "Kandinsky",
+      "date": "1913",
+      "status": "not-found"
+    },
+    {
+      "node": "futurism",
+      "title": "The City Rises",
+      "artist": "Boccioni",
+      "date": "1910",
+      "status": "not-found"
+    },
+    {
+      "node": "futurism",
+      "title": "Dynamism of a Dog on a Leash",
+      "artist": "Balla",
+      "date": "1912",
+      "status": "not-found"
+    },
+    {
+      "node": "futurism",
+      "title": "Unique Forms of Continuity in Space",
+      "artist": "Boccioni",
+      "date": "1913",
+      "status": "image",
+      "source": "The Metropolitan Museum of Art",
+      "url": "https://www.metmuseum.org/art/collection/search/485540",
+      "museumTitle": "Unique Forms of Continuity in Space",
+      "museumArtist": "Umberto Boccioni",
+      "museumDate": "1913, cast 1950",
+      "image": "https://images.metmuseum.org/CRDImages/ma/web-large/DT6411.jpg",
+      "credit": "The Metropolitan Museum of Art, public domain"
+    },
+    {
+      "node": "machine",
+      "title": "The City",
+      "artist": "Léger",
+      "date": "1919",
+      "status": "not-found"
+    },
+    {
+      "node": "machine",
+      "title": "Ballet Mécanique (film)",
+      "artist": "Léger and Dudley Murphy",
+      "date": "1924",
+      "status": "not-found"
+    },
+    {
+      "node": "orphism",
+      "title": "Simultaneous Windows on the City",
+      "artist": "R. Delaunay",
+      "date": "1912",
+      "status": "not-found"
+    },
+    {
+      "node": "orphism",
+      "title": "Amorpha, Fugue in Two Colours",
+      "artist": "Kupka",
+      "date": "1912",
+      "status": "not-found"
+    },
+    {
+      "node": "orphism",
+      "title": "Electric Prisms",
+      "artist": "S. Delaunay",
+      "date": "1914",
+      "status": "not-found"
+    },
+    {
+      "node": "suprematism",
+      "title": "Black Square",
+      "artist": "Malevich",
+      "date": "1915",
+      "status": "not-found"
+    },
+    {
+      "node": "suprematism",
+      "title": "Green Stripe",
+      "artist": "Rozanova",
+      "date": "1917",
+      "status": "not-found"
+    },
+    {
+      "node": "suprematism",
+      "title": "Suprematist Composition: White on White",
+      "artist": "Malevich",
+      "date": "1918",
+      "status": "not-found"
+    },
+    {
+      "node": "brancusi",
+      "title": "The Kiss",
+      "artist": "Brancusi",
+      "date": "1907–08",
+      "status": "not-found"
+    },
+    {
+      "node": "brancusi",
+      "title": "Mlle Pogany",
+      "artist": "Brancusi",
+      "date": "1912",
+      "status": "not-found"
+    },
+    {
+      "node": "brancusi",
+      "title": "Bird in Space",
+      "artist": "Brancusi",
+      "date": "1923 onward",
+      "status": "link",
+      "source": "The Metropolitan Museum of Art",
+      "url": "https://www.metmuseum.org/art/collection/search/486757",
+      "museumTitle": "Bird in Space",
+      "museumArtist": "Constantin Brancusi",
+      "museumDate": "1923",
+      "publicDomain": false
+    },
+    {
+      "node": "constructivism",
+      "title": "Beat the Whites with the Red Wedge",
+      "artist": "Lissitzky",
+      "date": "1919–20",
+      "status": "not-found"
+    },
+    {
+      "node": "constructivism",
+      "title": "Monument to the Third International (model)",
+      "artist": "Tatlin",
+      "date": "1919–20",
+      "status": "not-found"
+    },
+    {
+      "node": "constructivism",
+      "title": "Spatial Construction no. 12",
+      "artist": "Rodchenko",
+      "date": "c. 1920",
+      "status": "not-found"
+    },
+    {
+      "node": "dada",
+      "title": "Fountain",
+      "artist": "Duchamp",
+      "date": "1917",
+      "status": "not-found"
+    },
+    {
+      "node": "dada",
+      "title": "Cut with the Kitchen Knife",
+      "artist": "Höch",
+      "date": "1919–20",
+      "status": "not-found"
+    },
+    {
+      "node": "dada",
+      "title": "Merz pictures",
+      "artist": "Schwitters",
+      "date": "from 1919",
+      "status": "not-found"
+    },
+    {
+      "node": "purism",
+      "title": "Still Life",
+      "artist": "Le Corbusier",
+      "date": "1920",
+      "status": "not-found"
+    },
+    {
+      "node": "purism",
+      "title": "Pavillon de l'Esprit Nouveau",
+      "artist": "Le Corbusier",
+      "date": "1925",
+      "status": "not-found"
+    },
+    {
+      "node": "destijl",
+      "title": "Red and Blue Chair",
+      "artist": "Rietveld",
+      "date": "c. 1918–23",
+      "status": "not-found"
+    },
+    {
+      "node": "destijl",
+      "title": "Rietveld Schröder House",
+      "artist": "Rietveld",
+      "date": "1924",
+      "status": "not-found"
+    },
+    {
+      "node": "destijl",
+      "title": "Composition with Red, Blue and Yellow",
+      "artist": "Mondrian",
+      "date": "1930",
+      "status": "not-found"
+    },
+    {
+      "node": "surrealism",
+      "title": "The Harlequin's Carnival",
+      "artist": "Miró",
+      "date": "1924–25",
+      "status": "not-found"
+    },
+    {
+      "node": "surrealism",
+      "title": "The Treachery of Images",
+      "artist": "Magritte",
+      "date": "1929",
+      "status": "not-found"
+    },
+    {
+      "node": "surrealism",
+      "title": "The Persistence of Memory",
+      "artist": "Dalí",
+      "date": "1931",
+      "status": "not-found"
+    },
+    {
+      "node": "bauhaus",
+      "title": "Tea infuser MT49",
+      "artist": "Brandt",
+      "date": "1924",
+      "status": "not-found"
+    },
+    {
+      "node": "bauhaus",
+      "title": "Wassily Chair",
+      "artist": "Breuer",
+      "date": "1925–26",
+      "status": "not-found"
+    },
+    {
+      "node": "bauhaus",
+      "title": "Bauhaus building, Dessau",
+      "artist": "Gropius",
+      "date": "1925–26",
+      "status": "not-found"
+    },
+    {
+      "node": "modarch",
+      "title": "Villa Savoye",
+      "artist": "Le Corbusier",
+      "date": "1928–31",
+      "status": "not-found"
+    },
+    {
+      "node": "modarch",
+      "title": "Barcelona Pavilion",
+      "artist": "Mies van der Rohe",
+      "date": "1929",
+      "status": "not-found"
+    },
+    {
+      "node": "nongeo",
+      "title": "Painting",
+      "artist": "Miró",
+      "date": "1933",
+      "status": "not-found"
+    },
+    {
+      "node": "nongeo",
+      "title": "Human Concretion",
+      "artist": "Arp",
+      "date": "1935",
+      "status": "not-found"
+    },
+    {
+      "node": "geo",
+      "title": "Column",
+      "artist": "Gabo",
+      "date": "c. 1923",
+      "status": "not-found"
+    },
+    {
+      "node": "geo",
+      "title": "Composition with Red, Blue and Yellow",
+      "artist": "Mondrian",
+      "date": "1930",
+      "status": "not-found"
+    },
+    {
+      "node": "abex",
+      "title": "Autumn Rhythm (Number 30)",
+      "artist": "Pollock",
+      "date": "1950",
+      "status": "link",
+      "source": "The Metropolitan Museum of Art",
+      "url": "https://www.metmuseum.org/art/collection/search/488978",
+      "museumTitle": "Autumn Rhythm: Number 30, 1950",
+      "museumArtist": "Jackson Pollock",
+      "museumDate": "1950",
+      "publicDomain": false
+    },
+    {
+      "node": "abex",
+      "title": "Woman I",
+      "artist": "de Kooning",
+      "date": "1950–52",
+      "status": "not-found"
+    },
+    {
+      "node": "abex",
+      "title": "The Seasons",
+      "artist": "Krasner",
+      "date": "1957",
+      "status": "not-found"
+    },
+    {
+      "node": "colorfield",
+      "title": "Vir Heroicus Sublimis",
+      "artist": "Newman",
+      "date": "1950–51",
+      "status": "not-found"
+    },
+    {
+      "node": "colorfield",
+      "title": "Mountains and Sea",
+      "artist": "Frankenthaler",
+      "date": "1952",
+      "status": "not-found"
+    },
+    {
+      "node": "colorfield",
+      "title": "No. 61 (Rust and Blue)",
+      "artist": "Rothko",
+      "date": "1953",
+      "status": "not-found"
+    },
+    {
+      "node": "gutai",
+      "title": "Challenging Mud",
+      "artist": "Shiraga",
+      "date": "1955",
+      "status": "not-found"
+    },
+    {
+      "node": "gutai",
+      "title": "Electric Dress",
+      "artist": "Tanaka",
+      "date": "1956",
+      "status": "not-found"
+    },
+    {
+      "node": "gutai",
+      "title": "Passing Through",
+      "artist": "Murakami",
+      "date": "1956",
+      "status": "not-found"
+    },
+    {
+      "node": "neodada",
+      "title": "Flag",
+      "artist": "Johns",
+      "date": "1954–55",
+      "status": "not-found"
+    },
+    {
+      "node": "neodada",
+      "title": "Monogram",
+      "artist": "Rauschenberg",
+      "date": "1955–59",
+      "status": "not-found"
+    },
+    {
+      "node": "neodada",
+      "title": "18 Happenings in 6 Parts",
+      "artist": "Kaprow",
+      "date": "1959",
+      "status": "not-found"
+    },
+    {
+      "node": "opkinetic",
+      "title": "Movement in Squares",
+      "artist": "Riley",
+      "date": "1961",
+      "status": "not-found"
+    },
+    {
+      "node": "opkinetic",
+      "title": "Physichromie series",
+      "artist": "Cruz-Diez",
+      "date": "from 1959",
+      "status": "not-found"
+    },
+    {
+      "node": "opkinetic",
+      "title": "Penetrables",
+      "artist": "Soto",
+      "date": "from 1967",
+      "status": "not-found"
+    },
+    {
+      "node": "neoconcrete",
+      "title": "Bichos",
+      "artist": "Clark",
+      "date": "from 1960",
+      "status": "not-found"
+    },
+    {
+      "node": "neoconcrete",
+      "title": "Parangolés",
+      "artist": "Oiticica",
+      "date": "from 1964",
+      "status": "not-found"
+    },
+    {
+      "node": "neoconcrete",
+      "title": "Divisor",
+      "artist": "Pape",
+      "date": "1968",
+      "status": "not-found"
+    },
+    {
+      "node": "pop",
+      "title": "Just what is it that makes today's homes so different, so appealing?",
+      "artist": "Hamilton",
+      "date": "1956",
+      "status": "not-found"
+    },
+    {
+      "node": "pop",
+      "title": "Campbell's Soup Cans",
+      "artist": "Warhol",
+      "date": "1962",
+      "status": "not-found"
+    },
+    {
+      "node": "pop",
+      "title": "Whaam!",
+      "artist": "Lichtenstein",
+      "date": "1963",
+      "status": "not-found"
+    },
+    {
+      "node": "performance",
+      "title": "Cut Piece",
+      "artist": "Ono",
+      "date": "1964",
+      "status": "not-found"
+    },
+    {
+      "node": "performance",
+      "title": "I Like America and America Likes Me",
+      "artist": "Beuys",
+      "date": "1974",
+      "status": "not-found"
+    },
+    {
+      "node": "performance",
+      "title": "Rhythm 0",
+      "artist": "Abramović",
+      "date": "1974",
+      "status": "not-found"
+    },
+    {
+      "node": "minimalism",
+      "title": "\"monument\" for V. Tatlin",
+      "artist": "Flavin",
+      "date": "1964",
+      "status": "link",
+      "source": "Art Institute of Chicago",
+      "url": "https://www.artic.edu/artworks/52310",
+      "museumTitle": "\"monument\" for V. Tatlin",
+      "museumArtist": "Dan Flavin",
+      "museumDate": "1964",
+      "publicDomain": false
+    },
+    {
+      "node": "minimalism",
+      "title": "Equivalent VIII",
+      "artist": "Andre",
+      "date": "1966",
+      "status": "not-found"
+    },
+    {
+      "node": "minimalism",
+      "title": "Untitled (Stack)",
+      "artist": "Judd",
+      "date": "1967",
+      "status": "not-found"
+    },
+    {
+      "node": "video",
+      "title": "TV Buddha",
+      "artist": "Paik",
+      "date": "1974",
+      "status": "not-found"
+    },
+    {
+      "node": "video",
+      "title": "(Des)Ordres",
+      "artist": "Molnár",
+      "date": "1974",
+      "status": "not-found"
+    },
+    {
+      "node": "video",
+      "title": "Electronic Superhighway",
+      "artist": "Paik",
+      "date": "1995",
+      "status": "not-found"
+    },
+    {
+      "node": "conceptual",
+      "title": "One and Three Chairs",
+      "artist": "Kosuth",
+      "date": "1965",
+      "status": "not-found"
+    },
+    {
+      "node": "conceptual",
+      "title": "Date Paintings (Today series)",
+      "artist": "Kawara",
+      "date": "from 1966",
+      "status": "not-found"
+    },
+    {
+      "node": "conceptual",
+      "title": "Wall Drawings",
+      "artist": "LeWitt",
+      "date": "from 1968",
+      "status": "not-found"
+    },
+    {
+      "node": "feminist",
+      "title": "The Dinner Party",
+      "artist": "Chicago",
+      "date": "1974–79",
+      "status": "not-found"
+    },
+    {
+      "node": "feminist",
+      "title": "Post-Partum Document",
+      "artist": "Kelly",
+      "date": "1973–79",
+      "status": "not-found"
+    },
+    {
+      "node": "feminist",
+      "title": "Do Women Have to Be Naked to Get into the Met. Museum?",
+      "artist": "Guerrilla Girls",
+      "date": "1989",
+      "status": "skipped",
+      "reason": "no single named artist to match on"
+    },
+    {
+      "node": "landart",
+      "title": "Spiral Jetty",
+      "artist": "Smithson",
+      "date": "1970",
+      "status": "not-found"
+    },
+    {
+      "node": "landart",
+      "title": "Sun Tunnels",
+      "artist": "Holt",
+      "date": "1973–76",
+      "status": "not-found"
+    },
+    {
+      "node": "landart",
+      "title": "The Lightning Field",
+      "artist": "De Maria",
+      "date": "1977",
+      "status": "not-found"
+    },
+    {
+      "node": "street",
+      "title": "Subway drawings",
+      "artist": "Haring",
+      "date": "1980–85",
+      "status": "not-found"
+    },
+    {
+      "node": "street",
+      "title": "Crack Is Wack",
+      "artist": "Haring",
+      "date": "1986",
+      "status": "not-found"
+    },
+    {
+      "node": "street",
+      "title": "Girl with Balloon",
+      "artist": "Banksy",
+      "date": "2002",
+      "status": "not-found"
+    },
+    {
+      "node": "pictures",
+      "title": "Untitled Film Stills",
+      "artist": "Sherman",
+      "date": "1977–80",
+      "status": "not-found"
+    },
+    {
+      "node": "pictures",
+      "title": "After Walker Evans",
+      "artist": "Levine",
+      "date": "1981",
+      "status": "link",
+      "source": "The Metropolitan Museum of Art",
+      "url": "https://www.metmuseum.org/art/collection/search/267209",
+      "museumTitle": "After Walker Evans: 2",
+      "museumArtist": "Sherrie Levine",
+      "museumDate": "1981",
+      "publicDomain": false
+    },
+    {
+      "node": "pictures",
+      "title": "Untitled (Your body is a battleground)",
+      "artist": "Kruger",
+      "date": "1989",
+      "status": "not-found"
+    },
+    {
+      "node": "neoexp",
+      "title": "Untitled (Skull)",
+      "artist": "Basquiat",
+      "date": "1981",
+      "status": "not-found"
+    },
+    {
+      "node": "neoexp",
+      "title": "Margarethe",
+      "artist": "Kiefer",
+      "date": "1981",
+      "status": "not-found"
+    },
+    {
+      "node": "yba",
+      "title": "The Physical Impossibility of Death in the Mind of Someone Living",
+      "artist": "Hirst",
+      "date": "1991",
+      "status": "not-found"
+    },
+    {
+      "node": "yba",
+      "title": "House",
+      "artist": "Whiteread",
+      "date": "1993",
+      "status": "not-found"
+    },
+    {
+      "node": "yba",
+      "title": "My Bed",
+      "artist": "Emin",
+      "date": "1998",
+      "status": "not-found"
+    },
+    {
+      "node": "global",
+      "title": "Past Times",
+      "artist": "Marshall",
+      "date": "1997",
+      "status": "not-found"
+    },
+    {
+      "node": "global",
+      "title": "Shibboleth",
+      "artist": "Salcedo",
+      "date": "2007",
+      "status": "not-found"
+    },
+    {
+      "node": "global",
+      "title": "Sunflower Seeds",
+      "artist": "Ai Weiwei",
+      "date": "2010",
+      "status": "not-found"
+    },
+    {
+      "node": "relational",
+      "title": "\"Untitled\" (Portrait of Ross in L.A.)",
+      "artist": "González-Torres",
+      "date": "1991",
+      "status": "link",
+      "source": "Art Institute of Chicago",
+      "url": "https://www.artic.edu/artworks/152961",
+      "museumTitle": "\"Untitled\" (Portrait of Ross in L.A.)",
+      "museumArtist": "Felix Gonzalez-Torres",
+      "museumDate": "1991",
+      "publicDomain": false
+    },
+    {
+      "node": "relational",
+      "title": "Untitled (Free)",
+      "artist": "Tiravanija",
+      "date": "1992",
+      "status": "not-found"
+    },
+    {
+      "node": "relational",
+      "title": "Dorchester Projects",
+      "artist": "Gates",
+      "date": "from 2009",
+      "status": "not-found"
+    },
+    {
+      "node": "netart",
+      "title": "wwwwwwwww.jodi.org",
+      "artist": "JODI",
+      "date": "1995",
+      "status": "skipped",
+      "reason": "no single named artist to match on"
+    },
+    {
+      "node": "netart",
+      "title": "My Boyfriend Came Back from the War",
+      "artist": "Lialina",
+      "date": "1996",
+      "status": "not-found"
+    },
+    {
+      "node": "netart",
+      "title": "Super Mario Clouds",
+      "artist": "Arcangel",
+      "date": "2002",
+      "status": "not-found"
+    },
+    {
+      "node": "postinternet",
+      "title": "Factory of the Sun",
+      "artist": "Steyerl",
+      "date": "2015",
+      "status": "not-found"
+    },
+    {
+      "node": "postinternet",
+      "title": "A Family Finds Entertainment",
+      "artist": "Trecartin",
+      "date": "2004",
+      "status": "not-found"
+    },
+    {
+      "node": "immersive",
+      "title": "Infinity Mirror Room – Phalli's Field",
+      "artist": "Kusama",
+      "date": "1965",
+      "status": "not-found"
+    },
+    {
+      "node": "immersive",
+      "title": "The Weather Project",
+      "artist": "Eliasson",
+      "date": "2003",
+      "status": "not-found"
+    },
+    {
+      "node": "immersive",
+      "title": "teamLab Borderless",
+      "artist": "teamLab",
+      "date": "2018",
+      "status": "skipped",
+      "reason": "no single named artist to match on"
+    },
+    {
+      "node": "ai",
+      "title": "Portrait of Edmond de Belamy",
+      "artist": "Obvious",
+      "date": "2018",
+      "status": "skipped",
+      "reason": "no single named artist to match on"
+    },
+    {
+      "node": "ai",
+      "title": "Unsupervised",
+      "artist": "Anadol",
+      "date": "2022",
+      "status": "not-found"
+    },
+    {
+      "node": "ai",
+      "title": "Machine Dreams: Rainforest",
+      "artist": "Anadol",
+      "date": "2026",
+      "status": "not-found"
+    },
+    {
+      "node": "nft",
+      "title": "CryptoPunks",
+      "artist": "Larva Labs",
+      "date": "2017",
+      "status": "skipped",
+      "reason": "no single named artist to match on"
+    },
+    {
+      "node": "nft",
+      "title": "Everydays: The First 5000 Days",
+      "artist": "Beeple",
+      "date": "2021",
+      "status": "not-found"
+    },
+    {
+      "node": "nft",
+      "title": "Fidenza",
+      "artist": "Hobbs",
+      "date": "2021",
+      "status": "not-found"
+    }
+  ],
+  "representatives": [
+    {
+      "node": "japan",
+      "status": "listed",
+      "title": "Sudden Shower over Shin Ohashi Bridge and Atake (Ohashi Atake no yudachi), from the series \"One Hundred Famous Views of Edo (Meisho Edo hyakkei)\"",
+      "artist": "Utagawa Hiroshige",
+      "date": "1857",
+      "source": "Art Institute of Chicago",
+      "url": "https://www.artic.edu/artworks/64447",
+      "image": "https://www.artic.edu/iiif/2/7e3923a9-e254-8d3f-b377-68d86f6083df/full/843,/0/default.jpg",
+      "credit": "Art Institute of Chicago, public domain"
+    },
+    {
+      "node": "vangogh",
+      "status": "artist",
+      "title": "The Bedroom",
+      "artist": "Vincent van Gogh",
+      "date": "1889",
+      "source": "Art Institute of Chicago",
+      "url": "https://www.artic.edu/artworks/28560",
+      "image": "https://www.artic.edu/iiif/2/6644829f-f292-c5c4-a73c-0356a6fdbf0d/full/843,/0/default.jpg",
+      "credit": "Art Institute of Chicago, public domain"
+    },
+    {
+      "node": "gauguin",
+      "status": "artist",
+      "title": "Mahana no atua (Day of the God)",
+      "artist": "Paul Gauguin",
+      "date": "1894",
+      "source": "Art Institute of Chicago",
+      "url": "https://www.artic.edu/artworks/27943",
+      "image": "https://www.artic.edu/iiif/2/a4bef587-48a4-d186-813d-f297441b1ab3/full/843,/0/default.jpg",
+      "credit": "Art Institute of Chicago, public domain"
+    },
+    {
+      "node": "cezanne",
+      "status": "listed",
+      "title": "Mont Sainte-Victoire",
+      "artist": "Paul Cézanne",
+      "date": "ca. 1902–6",
+      "source": "The Metropolitan Museum of Art",
+      "url": "https://www.metmuseum.org/art/collection/search/435878",
+      "image": "https://images.metmuseum.org/CRDImages/ep/web-large/77J_045R2M.jpg",
+      "credit": "The Metropolitan Museum of Art, public domain"
+    },
+    {
+      "node": "seurat",
+      "status": "listed",
+      "title": "A Sunday on La Grande Jatte — 1884",
+      "artist": "Georges Seurat",
+      "date": "1884–86, border added 1888–89",
+      "source": "Art Institute of Chicago",
+      "url": "https://www.artic.edu/artworks/27992",
+      "image": "https://www.artic.edu/iiif/2/2d484387-2509-5e8e-2c43-22f9981972eb/full/843,/0/default.jpg",
+      "credit": "Art Institute of Chicago, public domain"
+    },
+    {
+      "node": "redon",
+      "status": "artist",
+      "title": "Still Life with Flowers",
+      "artist": "Odilon Redon",
+      "date": "1905",
+      "source": "Art Institute of Chicago",
+      "url": "https://www.artic.edu/artworks/110982",
+      "image": "https://www.artic.edu/iiif/2/bdb9f780-83be-dd12-191d-54a77c5444ab/full/843,/0/default.jpg",
+      "credit": "Art Institute of Chicago, public domain"
+    },
+    {
+      "node": "rousseau",
+      "status": "artist",
+      "title": "Sawmill, Outskirts of Paris",
+      "artist": "Henri Rousseau",
+      "date": "c. 1893/95",
+      "source": "Art Institute of Chicago",
+      "url": "https://www.artic.edu/artworks/68433",
+      "image": "https://www.artic.edu/iiif/2/3826e366-e82a-e853-12e4-b303a1618103/full/843,/0/default.jpg",
+      "credit": "Art Institute of Chicago, public domain"
+    },
+    {
+      "node": "neareast",
+      "status": "none",
+      "reason": "no public-domain work by the listed artists found"
+    },
+    {
+      "node": "african",
+      "status": "none",
+      "reason": "no public-domain work by the listed artists found"
+    },
+    {
+      "node": "fauvism",
+      "status": "artist",
+      "title": "Still Life with Geranium",
+      "artist": "Henri Matisse",
+      "date": "1906",
+      "source": "Art Institute of Chicago",
+      "url": "https://www.artic.edu/artworks/87045",
+      "image": "https://www.artic.edu/iiif/2/d0049e0b-bd55-020e-aa8c-b137d06ae7df/full/843,/0/default.jpg",
+      "credit": "Art Institute of Chicago, public domain"
+    },
+    {
+      "node": "cubism",
+      "status": "none",
+      "reason": "no public-domain work by the listed artists found"
+    },
+    {
+      "node": "expressionism",
+      "status": "artist",
+      "title": "Man's Head with Nude",
+      "artist": "Ernst Ludwig Kirchner",
+      "date": "1908",
+      "source": "Art Institute of Chicago",
+      "url": "https://www.artic.edu/artworks/90123",
+      "image": "https://www.artic.edu/iiif/2/b8e7fe7d-5882-3735-619b-ed3e858bb96a/full/843,/0/default.jpg",
+      "credit": "Art Institute of Chicago, public domain"
+    },
+    {
+      "node": "futurism",
+      "status": "listed",
+      "title": "Unique Forms of Continuity in Space",
+      "artist": "Umberto Boccioni",
+      "date": "1913, cast 1950",
+      "source": "The Metropolitan Museum of Art",
+      "url": "https://www.metmuseum.org/art/collection/search/485540",
+      "image": "https://images.metmuseum.org/CRDImages/ma/web-large/DT6411.jpg",
+      "credit": "The Metropolitan Museum of Art, public domain"
+    },
+    {
+      "node": "machine",
+      "status": "none",
+      "reason": "no public-domain work by the listed artists found"
+    },
+    {
+      "node": "orphism",
+      "status": "none",
+      "reason": "no public-domain work by the listed artists found"
+    },
+    {
+      "node": "suprematism",
+      "status": "none",
+      "reason": "no public-domain work by the listed artists found"
+    },
+    {
+      "node": "brancusi",
+      "status": "none",
+      "reason": "no public-domain work by the listed artists found"
+    },
+    {
+      "node": "constructivism",
+      "status": "none",
+      "reason": "no public-domain work by the listed artists found"
+    },
+    {
+      "node": "dada",
+      "status": "none",
+      "reason": "no public-domain work by the listed artists found"
+    },
+    {
+      "node": "purism",
+      "status": "none",
+      "reason": "no public-domain work by the listed artists found"
+    },
+    {
+      "node": "destijl",
+      "status": "artist",
+      "title": "Lozenge Composition with Yellow, Black, Blue, Red, and Gray",
+      "artist": "Piet Mondrian",
+      "date": "1921",
+      "source": "Art Institute of Chicago",
+      "url": "https://www.artic.edu/artworks/109819",
+      "image": "https://www.artic.edu/iiif/2/25f660ee-f1db-d13b-42a5-56df97c98ba7/full/843,/0/default.jpg",
+      "credit": "Art Institute of Chicago, public domain"
+    },
+    {
+      "node": "surrealism",
+      "status": "none",
+      "reason": "no public-domain work by the listed artists found"
+    },
+    {
+      "node": "bauhaus",
+      "status": "none",
+      "reason": "no public-domain work by the listed artists found"
+    },
+    {
+      "node": "modarch",
+      "status": "none",
+      "reason": "no public-domain work by the listed artists found"
+    },
+    {
+      "node": "nongeo",
+      "status": "none",
+      "reason": "no dates to search within"
+    },
+    {
+      "node": "geo",
+      "status": "none",
+      "reason": "no dates to search within"
+    },
+    {
+      "node": "abex",
+      "status": "none",
+      "reason": "after 1935: works still in copyright"
+    },
+    {
+      "node": "colorfield",
+      "status": "none",
+      "reason": "after 1935: works still in copyright"
+    },
+    {
+      "node": "gutai",
+      "status": "none",
+      "reason": "after 1935: works still in copyright"
+    },
+    {
+      "node": "neodada",
+      "status": "none",
+      "reason": "after 1935: works still in copyright"
+    },
+    {
+      "node": "opkinetic",
+      "status": "none",
+      "reason": "after 1935: works still in copyright"
+    },
+    {
+      "node": "neoconcrete",
+      "status": "none",
+      "reason": "after 1935: works still in copyright"
+    },
+    {
+      "node": "pop",
+      "status": "none",
+      "reason": "after 1935: works still in copyright"
+    },
+    {
+      "node": "performance",
+      "status": "none",
+      "reason": "after 1935: works still in copyright"
+    },
+    {
+      "node": "minimalism",
+      "status": "none",
+      "reason": "after 1935: works still in copyright"
+    },
+    {
+      "node": "video",
+      "status": "none",
+      "reason": "after 1935: works still in copyright"
+    },
+    {
+      "node": "conceptual",
+      "status": "none",
+      "reason": "after 1935: works still in copyright"
+    },
+    {
+      "node": "feminist",
+      "status": "none",
+      "reason": "after 1935: works still in copyright"
+    },
+    {
+      "node": "landart",
+      "status": "none",
+      "reason": "after 1935: works still in copyright"
+    },
+    {
+      "node": "street",
+      "status": "none",
+      "reason": "after 1935: works still in copyright"
+    },
+    {
+      "node": "pictures",
+      "status": "none",
+      "reason": "after 1935: works still in copyright"
+    },
+    {
+      "node": "neoexp",
+      "status": "none",
+      "reason": "after 1935: works still in copyright"
+    },
+    {
+      "node": "yba",
+      "status": "none",
+      "reason": "after 1935: works still in copyright"
+    },
+    {
+      "node": "global",
+      "status": "none",
+      "reason": "after 1935: works still in copyright"
+    },
+    {
+      "node": "relational",
+      "status": "none",
+      "reason": "after 1935: works still in copyright"
+    },
+    {
+      "node": "netart",
+      "status": "none",
+      "reason": "after 1935: works still in copyright"
+    },
+    {
+      "node": "postinternet",
+      "status": "none",
+      "reason": "after 1935: works still in copyright"
+    },
+    {
+      "node": "immersive",
+      "status": "none",
+      "reason": "after 1935: works still in copyright"
+    },
+    {
+      "node": "ai",
+      "status": "none",
+      "reason": "after 1935: works still in copyright"
+    },
+    {
+      "node": "nft",
+      "status": "none",
+      "reason": "after 1935: works still in copyright"
+    }
+  ]
+}
