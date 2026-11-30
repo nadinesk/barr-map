@@ -54,7 +54,7 @@ are worth a second look. None is changed in the data until someone confirms it.
 9. **Kandinsky and the 1910 Munich Islamic art show** (`neareast`). His visit is
    documented by his review in *Apollon* (October 1910); Matisse also visited.
 
-## Museum links (`data/museum-links.json`, checked 30 November 2026)
+## Museum and Wikipedia links (checked 30 November 2026)
 
 10. **Hamilton, *Just what is it that makes today's homes so different, so
     appealing?*** One record gives Kunsthalle Tübingen as the holder, another a
@@ -74,6 +74,18 @@ are worth a second look. None is changed in the data until someone confirms it.
 14. **Series and multiples have no link on purpose:** Physichromies, Penetrables,
     Bichos, Parangolés, Date Paintings, Wall Drawings, the Guerrilla Girls poster,
     CryptoPunks. Linking one museum's example could be read as "the" work.
+
+15. **Rozanova, *Green Stripe*.** Holder given as the Rostov Kremlin Museum-Reserve on
+    the strength of secondary sources (art press, Wikipedia); no museum record found.
+16. **Brandt, *Tea infuser MT49*.** MoMA holds a 1924 Brandt teapot, but I couldn't
+    confirm it is MT49, so no link and no note. The title shows as plain text.
+17. **Wikipedia links (`data/wikipedia.json`).** Each is the exact article about the
+    work, found by `scripts/fetch-wikipedia.mjs` and checked by hand. Rejected
+    automatic matches are listed in that script's `REJECT`, with reasons: a
+    different Gonzalez-Torres work, the Bauhaus school instead of the building, and
+    the phrase "electronic superhighway" instead of Paik's work. Redirects to an
+    artist's biography (*Sun Tunnels*, *The Weather Project*) are blocked by rule.
+    Works with no article about them get no Wikipedia link at all.
 
 ## Sources
 

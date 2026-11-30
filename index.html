@@ -56,6 +56,7 @@ aside h3{font-size:16px;margin:18px 0 6px;font-weight:700}
 .tag{display:inline-block;padding:3px 10px;border-radius:999px;background:var(--bg);font-size:14px}
 ul.works{list-style:none;padding:0;margin:0;display:grid;gap:8px}
 .works li{background:var(--bg);border-radius:10px;padding:10px 12px;border-left:4px solid var(--red)}
+.works .wt{font-weight:600}
 .works a{color:var(--ink);font-weight:600;text-decoration-color:var(--red);text-underline-offset:3px}
 .works small{display:block;color:var(--muted);font-size:13.5px}
 .works .pic{display:block;margin-top:10px}
@@ -116,6 +117,9 @@ const art = new Map(artData.works.filter(a=>a.status==='image'||a.status==='link
 // Hand-checked holder pages and notes (data/museum-links.json), used where the script found nothing.
 const linkData = await fetch('data/museum-links.json').then(r=>r.ok?r.json():{links:[]}).catch(()=>({links:[]}));
 const held = new Map(linkData.links.map(l=>[l.node+'|'+l.title,l]));
+// Exact Wikipedia articles about each work (data/wikipedia.json), links only.
+const wikiData = await fetch('data/wikipedia.json').then(r=>r.ok?r.json():{works:[]}).catch(()=>({works:[]}));
+const wiki = new Map(wikiData.works.filter(w=>w.url).map(w=>[w.node+'|'+w.title,w.url]));
 // One public-domain picture per node (a listed work, or another work by a listed artist).
 const reps = new Map((artData.representatives||[]).filter(r=>r.image).map(r=>[r.node,r]));
 const thumb = r => r.image.replace('/full/843,/','/full/240,/'); // AIC IIIF can serve a smaller size; Met URLs pass through
@@ -168,11 +172,11 @@ function repFigure(id){
   return `<figure class="rep"><a href="${esc(r.url)}" target="_blank" rel="noopener"><img src="${esc(r.image)}" alt="${esc(repLabel(r))}" loading="lazy" decoding="async"></a>
   <figcaption>Example: ${esc(repLabel(r))}. ${esc(r.credit)}. <a href="${esc(r.url)}" target="_blank" rel="noopener">Museum page</a></figcaption></figure>`;
 }
-const look = w => 'https://en.wikipedia.org/w/index.php?search='+encodeURIComponent(w[0]+' '+w[1]);
 function workItem(id,w){
-  const a=art.get(id+'|'+w[0]), m=!a&&held.get(id+'|'+w[0]);
-  const href=a?a.url:m&&m.url?m.url:look(w);
-  let h=`<li><a href="${esc(href)}" target="_blank" rel="noopener">${esc(w[0])}</a><small>${esc(w[1])}, ${esc(w[2])}</small>`;
+  const k=id+'|'+w[0], a=art.get(k), m=!a&&held.get(k), wk=wiki.get(k);
+  // Title goes to the holder's page, else the exact Wikipedia article, else nowhere.
+  const href=a?a.url:m&&m.url?m.url:wk||null;
+  let h=`<li>${href?`<a href="${esc(href)}" target="_blank" rel="noopener">${esc(w[0])}</a>`:`<span class="wt">${esc(w[0])}</span>`}<small>${esc(w[1])}, ${esc(w[2])}</small>`;
   if(m){
     const page=m.url?` <a href="${esc(m.url)}" target="_blank" rel="noopener">${m.status==='online'?'Open the work':'Museum page'}</a>`:'';
     h+=`<small class="credit">${m.holder?`At ${esc(m.holder)}. `:''}${m.note?esc(m.note):''}${page}</small>`;
@@ -184,6 +188,7 @@ function workItem(id,w){
   } else if(a){
     h+=`<small class="credit">At ${esc(a.source)}${a.publicDomain?'':' (still in copyright, so no image here)'}. <a href="${esc(a.url)}" target="_blank" rel="noopener">Museum page</a></small>`;
   }
+  if(wk&&wk!==href)h+=`<small class="credit"><a href="${esc(wk)}" target="_blank" rel="noopener">Wikipedia article</a></small>`;
   return h+'</li>';
 }
 function show(id){

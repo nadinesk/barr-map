@@ -1,0 +1,866 @@
+{
+  "generated": "2026-11-30",
+  "note": "Written by scripts/fetch-wikipedia.mjs. Links to the English Wikipedia article about each work, where one exists. Links only, no images.",
+  "works": [
+    {
+      "node": "japan",
+      "title": "The Great Wave off Kanagawa",
+      "article": "The Great Wave off Kanagawa",
+      "url": "https://en.wikipedia.org/wiki/The_Great_Wave_off_Kanagawa",
+      "opening": "The Great Wave off Kanagawa (Japanese: 神奈川沖浪裏, Hepburn: Kanagawa-oki Nami Ura; lit. 'Under the Wave off Kanagawa') is a woodblock print by the Japanese ukiyo-e "
+    },
+    {
+      "node": "japan",
+      "title": "Sudden Shower over Shin-Ōhashi Bridge",
+      "article": "Sudden Shower over Shin-Ōhashi Bridge and Atake",
+      "url": "https://en.wikipedia.org/wiki/Sudden_Shower_over_Shin-%C5%8Chashi_Bridge_and_Atake",
+      "opening": "Sudden Shower over Shin-Ōhashi bridge and Atake (大はしあたけの夕立, Ōhashi atake no yūdachi) is a woodblock print in the ukiyo-e genre by the Japanese artist Hiroshige."
+    },
+    {
+      "node": "vangogh",
+      "title": "The Starry Night",
+      "article": "The Starry Night",
+      "url": "https://en.wikipedia.org/wiki/The_Starry_Night",
+      "opening": "The Starry Night is an oil-on-canvas painting by the Dutch Post-Impressionist painter Vincent van Gogh. Painted in June 1889, it depicts the view from the east-"
+    },
+    {
+      "node": "vangogh",
+      "title": "Sunflowers",
+      "article": "Sunflowers (Van Gogh series)",
+      "url": "https://en.wikipedia.org/wiki/Sunflowers_(Van_Gogh_series)",
+      "opening": "Sunflowers (original title, in French: Tournesols) is the title of two series of still life paintings by the Dutch painter Vincent van Gogh. The first series, e"
+    },
+    {
+      "node": "vangogh",
+      "title": "Wheatfield with Crows",
+      "article": "Wheatfield with Crows",
+      "url": "https://en.wikipedia.org/wiki/Wheatfield_with_Crows",
+      "opening": "Wheatfield with Crows (Dutch: Korenveld met kraaien) is a July 1890 painting by Vincent van Gogh. It has been cited by several critics as one of his greatest wo"
+    },
+    {
+      "node": "gauguin",
+      "title": "Vision After the Sermon",
+      "article": "Vision After the Sermon",
+      "url": "https://en.wikipedia.org/wiki/Vision_After_the_Sermon",
+      "opening": "Vision after the Sermon (Jacob Wrestling with the Angel) is an oil painting by French artist Paul Gauguin, completed in 1888. It is now in the Scottish National"
+    },
+    {
+      "node": "gauguin",
+      "title": "Breton Women in the Meadow",
+      "article": null
+    },
+    {
+      "node": "gauguin",
+      "title": "Where Do We Come From? What Are We? Where Are We Going?",
+      "article": "Where Do We Come From? What Are We? Where Are We Going?",
+      "url": "https://en.wikipedia.org/wiki/Where_Do_We_Come_From%3F_What_Are_We%3F_Where_Are_We_Going%3F",
+      "opening": "Where Do We Come From? What Are We? Where Are We Going? (French: D'où venons-nous ? Que sommes-nous ? Où allons-nous ?) is an 1897–98 painting by French artist "
+    },
+    {
+      "node": "cezanne",
+      "title": "Mont Sainte-Victoire (series)",
+      "article": "Mont Sainte-Victoire (Cézanne)",
+      "url": "https://en.wikipedia.org/wiki/Mont_Sainte-Victoire_(C%C3%A9zanne)",
+      "opening": "Mont Sainte-Victoire is a series of oil paintings by French artist Paul Cézanne, depicting the French mountain Montagne Sainte-Victoire in Provence. "
+    },
+    {
+      "node": "cezanne",
+      "title": "The Card Players (series)",
+      "article": "The Card Players",
+      "url": "https://en.wikipedia.org/wiki/The_Card_Players",
+      "opening": "The Card Players is a series of oil paintings by the French Post-Impressionist artist Paul Cézanne. Painted during Cézanne's final period in the early 1890s, th"
+    },
+    {
+      "node": "cezanne",
+      "title": "The Large Bathers",
+      "article": null
+    },
+    {
+      "node": "seurat",
+      "title": "A Sunday on La Grande Jatte",
+      "article": "A Sunday Afternoon on the Island of La Grande Jatte",
+      "url": "https://en.wikipedia.org/wiki/A_Sunday_Afternoon_on_the_Island_of_La_Grande_Jatte",
+      "opening": "A Sunday Afternoon on the Island of La Grande Jatte (French: Un dimanche après-midi à l'Île de la Grande Jatte) was painted from 1884 to 1886 and is Georges Seu"
+    },
+    {
+      "node": "seurat",
+      "title": "Le Chahut",
+      "article": "Le Chahut",
+      "url": "https://en.wikipedia.org/wiki/Le_Chahut",
+      "opening": "Le Chahut (English: The Can-can) is a Neo-Impressionist painting by Georges Seurat, dated 1889–90. It was first exhibited at the 1890 Salon de la Société des Ar"
+    },
+    {
+      "node": "seurat",
+      "title": "Portrait of Félix Fénéon",
+      "article": null
+    },
+    {
+      "node": "redon",
+      "title": "The Smiling Spider",
+      "article": null
+    },
+    {
+      "node": "redon",
+      "title": "Ophelia among the Flowers",
+      "article": null
+    },
+    {
+      "node": "redon",
+      "title": "The Cyclops",
+      "article": "The Cyclops (Redon)",
+      "url": "https://en.wikipedia.org/wiki/The_Cyclops_(Redon)",
+      "opening": "The Cyclops (French: Le Cyclope) is a symbolist painting by Odilon Redon that depicts the myth of the love of Polyphemus for the nymph Galatea. It was painted i"
+    },
+    {
+      "node": "rousseau",
+      "title": "Surprised!",
+      "article": "Tiger in a Tropical Storm",
+      "url": "https://en.wikipedia.org/wiki/Tiger_in_a_Tropical_Storm",
+      "opening": "Tiger in a Tropical Storm or Surprised! is an 1891 oil-on-canvas painting by Henri Rousseau. It was the first of the jungle paintings for which the artist is c"
+    },
+    {
+      "node": "rousseau",
+      "title": "The Sleeping Gypsy",
+      "article": "The Sleeping Gypsy",
+      "url": "https://en.wikipedia.org/wiki/The_Sleeping_Gypsy",
+      "opening": "The Sleeping Gypsy (French: La Bohémienne endormie) is an 1897 oil on canvas painting by the French Naïve artist Henri Rousseau (1844–1910). It is a fantastica"
+    },
+    {
+      "node": "rousseau",
+      "title": "The Dream",
+      "article": "The Dream (Rousseau)",
+      "url": "https://en.wikipedia.org/wiki/The_Dream_(Rousseau)",
+      "opening": "The Dream (French: Le Rêve; occasionally also known as Le Songe or Rêve exotique) is a large oil-on-canvas painting created by Henri Rousseau in 1910, one of mo"
+    },
+    {
+      "node": "neareast",
+      "title": "Shahnameh of Shah Tahmasp",
+      "article": "Shahnameh of Shah Tahmasp",
+      "url": "https://en.wikipedia.org/wiki/Shahnameh_of_Shah_Tahmasp",
+      "opening": "The Shahnameh of Shah Tahmasp (Persian: شاهنامه شاه‌طهماسب) or Houghton Shahnameh is one of the most famous illustrated manuscripts of the Shahnameh, the nation"
+    },
+    {
+      "node": "neareast",
+      "title": "Ardabil Carpet",
+      "article": null
+    },
+    {
+      "node": "african",
+      "title": "Fang reliquary guardian figure (byeri)",
+      "article": null
+    },
+    {
+      "node": "african",
+      "title": "Les Demoiselles d'Avignon (shows the influence)",
+      "article": "Les Demoiselles d'Avignon",
+      "url": "https://en.wikipedia.org/wiki/Les_Demoiselles_d%27Avignon",
+      "opening": "Les Demoiselles d'Avignon (pronounced [le demwazɛl d‿aviɲɔ̃]; The Young Ladies of Avignon, originally titled The Brothel of Avignon) is a large oil painting cre"
+    },
+    {
+      "node": "fauvism",
+      "title": "Woman with a Hat",
+      "article": "Woman with a Hat",
+      "url": "https://en.wikipedia.org/wiki/Woman_with_a_Hat",
+      "opening": "Woman with a Hat (French: La femme au chapeau) is an oil-on-canvas painting by Henri Matisse. It depicts Matisse's wife, Amélie Matisse. It was painted in 1905 "
+    },
+    {
+      "node": "fauvism",
+      "title": "The Joy of Life",
+      "article": "Le bonheur de vivre",
+      "url": "https://en.wikipedia.org/wiki/Le_bonheur_de_vivre",
+      "opening": "Le bonheur de vivre (The Joy of Life) is a painting by Henri Matisse. Along with Picasso's Les Demoiselles d'Avignon, Le bonheur de vivre is regarded as one of "
+    },
+    {
+      "node": "fauvism",
+      "title": "Charing Cross Bridge",
+      "article": null
+    },
+    {
+      "node": "cubism",
+      "title": "Les Demoiselles d'Avignon",
+      "article": "Les Demoiselles d'Avignon",
+      "url": "https://en.wikipedia.org/wiki/Les_Demoiselles_d%27Avignon",
+      "opening": "Les Demoiselles d'Avignon (pronounced [le demwazɛl d‿aviɲɔ̃]; The Young Ladies of Avignon, originally titled The Brothel of Avignon) is a large oil painting cre"
+    },
+    {
+      "node": "cubism",
+      "title": "Violin and Candlestick",
+      "article": null
+    },
+    {
+      "node": "cubism",
+      "title": "Still Life with Chair Caning",
+      "article": "Still Life with Chair Caning",
+      "url": "https://en.wikipedia.org/wiki/Still_Life_with_Chair_Caning",
+      "opening": "Still Life with Chair Caning is an ovular 1912 mixed-media collage work by Pablo Picasso (1881–1973), which is considered to be the first cubist collage as well"
+    },
+    {
+      "node": "expressionism",
+      "title": "Street, Dresden",
+      "article": null
+    },
+    {
+      "node": "expressionism",
+      "title": "The Large Blue Horses",
+      "article": null
+    },
+    {
+      "node": "expressionism",
+      "title": "Composition VII",
+      "article": "Composition VII",
+      "url": "https://en.wikipedia.org/wiki/Composition_VII",
+      "opening": "Composition VII is a 1913 abstract oil painting by Russian-born painter Wassily Kandinsky. It is in the collection of the Tretyakov Gallery, in Moscow. Art hist"
+    },
+    {
+      "node": "futurism",
+      "title": "The City Rises",
+      "article": "The City Rises",
+      "url": "https://en.wikipedia.org/wiki/The_City_Rises",
+      "opening": "The City Rises (La città che sale) (1910) is an oil painting by the Italian painter, Umberto Boccioni. It was his first major Futurist work."
+    },
+    {
+      "node": "futurism",
+      "title": "Dynamism of a Dog on a Leash",
+      "article": "Dynamism of a Dog on a Leash",
+      "url": "https://en.wikipedia.org/wiki/Dynamism_of_a_Dog_on_a_Leash",
+      "opening": "Dynamism of a Dog on a Leash (Italian: Dinamismo di un cane al guinzaglio), sometimes called Dog on a Leash or Leash in Motion, is a 1912 oil painting by Italia"
+    },
+    {
+      "node": "futurism",
+      "title": "Unique Forms of Continuity in Space",
+      "article": "Unique Forms of Continuity in Space",
+      "url": "https://en.wikipedia.org/wiki/Unique_Forms_of_Continuity_in_Space",
+      "opening": "Unique Forms of Continuity in Space (Italian: Forme uniche della continuità nello spazio) is a 1913 Futurist sculpture by Umberto Boccioni. It is seen as an exp"
+    },
+    {
+      "node": "machine",
+      "title": "The City",
+      "article": "The City (Léger)",
+      "url": "https://en.wikipedia.org/wiki/The_City_(L%C3%A9ger)",
+      "opening": "The City (French: La Ville) is an oil on canvas painting by French painter and sculptor Fernand Léger, from 1919. The painting is a Cubist perspective of a cit"
+    },
+    {
+      "node": "machine",
+      "title": "Ballet Mécanique (film)",
+      "article": "Ballet Mécanique",
+      "url": "https://en.wikipedia.org/wiki/Ballet_M%C3%A9canique",
+      "opening": "Ballet Mécanique is a 1924 French Dadaist, post-Cubist art film conceived, written, and co-directed by the artist Fernand Léger and the filmmaker Dudley Murphy "
+    },
+    {
+      "node": "orphism",
+      "title": "Simultaneous Windows on the City",
+      "article": null
+    },
+    {
+      "node": "orphism",
+      "title": "Amorpha, Fugue in Two Colours",
+      "article": null
+    },
+    {
+      "node": "orphism",
+      "title": "Electric Prisms",
+      "article": null
+    },
+    {
+      "node": "suprematism",
+      "title": "Black Square",
+      "article": "Black Square",
+      "url": "https://en.wikipedia.org/wiki/Black_Square",
+      "opening": "Black Square (Russian: Чёрный квадрат) is a 1915 oil on linen canvas painting by the Russian avant-garde artist and theorist Kazimir Malevich. There are four pa"
+    },
+    {
+      "node": "suprematism",
+      "title": "Green Stripe",
+      "article": null
+    },
+    {
+      "node": "suprematism",
+      "title": "Suprematist Composition: White on White",
+      "article": "White on White",
+      "url": "https://en.wikipedia.org/wiki/White_on_White",
+      "opening": "Suprematist Composition: White on White (1918) is an abstract oil-on-canvas painting by Kazimir Malevich. It is one of the more well-known examples of the Russi"
+    },
+    {
+      "node": "brancusi",
+      "title": "The Kiss",
+      "article": "The Kiss (Brâncuși sculpture)",
+      "url": "https://en.wikipedia.org/wiki/The_Kiss_(Br%C3%A2ncu%C8%99i_sculpture)",
+      "opening": "The Kiss (in Romanian: Sărutul /səˈrutul/) is a sculpture by Romanian Modernist sculptor Constantin Brâncuși. It is an early example of his proto-cubist style "
+    },
+    {
+      "node": "brancusi",
+      "title": "Mlle Pogany",
+      "article": null
+    },
+    {
+      "node": "brancusi",
+      "title": "Bird in Space",
+      "article": "Bird in Space",
+      "url": "https://en.wikipedia.org/wiki/Bird_in_Space",
+      "opening": "Bird in Space (L'Oiseau dans l'espace) is a series of sculptures by Romanian sculptor Constantin Brâncuși. The original work was created in 1923 and made of mar"
+    },
+    {
+      "node": "constructivism",
+      "title": "Beat the Whites with the Red Wedge",
+      "article": "Beat the Whites with the Red Wedge",
+      "url": "https://en.wikipedia.org/wiki/Beat_the_Whites_with_the_Red_Wedge",
+      "opening": "Beat the Whites with the Red Wedge (Russian: Клином красным бей белых!, Klinom krasnym bey belykh!) is a 1919 lithographic Bolshevik propaganda poster by El Lis"
+    },
+    {
+      "node": "constructivism",
+      "title": "Monument to the Third International (model)",
+      "article": "Tatlin's Tower",
+      "url": "https://en.wikipedia.org/wiki/Tatlin%27s_Tower",
+      "opening": "Tatlinʼs Tower, or the project for the Monument to the Third International (1919–20), was a design for a grand monumental building by the Russian artist and arc"
+    },
+    {
+      "node": "constructivism",
+      "title": "Spatial Construction no. 12",
+      "article": null
+    },
+    {
+      "node": "dada",
+      "title": "Fountain",
+      "article": "Fountain (Duchamp)",
+      "url": "https://en.wikipedia.org/wiki/Fountain_(Duchamp)",
+      "opening": "Fountain was a readymade sculpture attributed to Marcel Duchamp in 1917, consisting of a porcelain urinal signed \"R. Mutt\". The work is regarded by art historia"
+    },
+    {
+      "node": "dada",
+      "title": "Cut with the Kitchen Knife",
+      "article": null
+    },
+    {
+      "node": "dada",
+      "title": "Merz pictures",
+      "article": null
+    },
+    {
+      "node": "purism",
+      "title": "Still Life",
+      "article": null
+    },
+    {
+      "node": "purism",
+      "title": "Pavillon de l'Esprit Nouveau",
+      "article": "Pavillon de l'Esprit Nouveau",
+      "url": "https://en.wikipedia.org/wiki/Pavillon_de_l%27Esprit_Nouveau",
+      "opening": "Pavillon de l'Esprit Nouveau was a model home constructed for the 1925 International Exhibition of Modern Decorative and Industrial Arts in Paris, France. The b"
+    },
+    {
+      "node": "destijl",
+      "title": "Red and Blue Chair",
+      "article": "Red and Blue Chair",
+      "url": "https://en.wikipedia.org/wiki/Red_and_Blue_Chair",
+      "opening": "The Red and Blue Chair is a chair designed in 1917 by Gerrit Rietveld. It represents one of the first explorations by the De Stijl art movement in three dimensi"
+    },
+    {
+      "node": "destijl",
+      "title": "Rietveld Schröder House",
+      "article": "Rietveld Schröder House",
+      "url": "https://en.wikipedia.org/wiki/Rietveld_Schr%C3%B6der_House",
+      "opening": "The Rietveld Schröder House (Dutch: Rietveld Schröderhuis; also known as the Schröder House) in Utrecht (Prins Hendriklaan 50) was built in 1924 by Dutch archit"
+    },
+    {
+      "node": "destijl",
+      "title": "Composition with Red, Blue and Yellow",
+      "article": "Composition with Red, Blue and Yellow",
+      "url": "https://en.wikipedia.org/wiki/Composition_with_Red,_Blue_and_Yellow",
+      "opening": "Composition with Red, Blue and Yellow is an oil on canvas painting by Piet Mondrian, from 1930."
+    },
+    {
+      "node": "surrealism",
+      "title": "The Harlequin's Carnival",
+      "article": "The Harlequin's Carnival",
+      "url": "https://en.wikipedia.org/wiki/The_Harlequin%27s_Carnival",
+      "opening": "The Harlequin's Carnival (Spanish: Carnaval de Arlequín) is an oil painting painted by Joan Miró between 1924 and 1925. It is one of the most outstanding surrea"
+    },
+    {
+      "node": "surrealism",
+      "title": "The Treachery of Images",
+      "article": "The Treachery of Images",
+      "url": "https://en.wikipedia.org/wiki/The_Treachery_of_Images",
+      "opening": "The Treachery of Images (French: La Trahison des images) is a 1929 painting by Belgian surrealist painter René Magritte. It is also known as This Is Not a Pipe,"
+    },
+    {
+      "node": "surrealism",
+      "title": "The Persistence of Memory",
+      "article": "The Persistence of Memory",
+      "url": "https://en.wikipedia.org/wiki/The_Persistence_of_Memory",
+      "opening": "The Persistence of Memory (Catalan: La persistència de la memòria, Spanish: La persistencia de la memoria) is a 1931 painting by artist Salvador Dalí regarded a"
+    },
+    {
+      "node": "bauhaus",
+      "title": "Tea infuser MT49",
+      "article": null
+    },
+    {
+      "node": "bauhaus",
+      "title": "Wassily Chair",
+      "article": "Wassily chair",
+      "url": "https://en.wikipedia.org/wiki/Wassily_chair",
+      "opening": "The Wassily chair, also known as the Model B3 chair, was designed by Marcel Breuer in 1925–1926 while he was the head of the cabinet-making workshop at the Bauh"
+    },
+    {
+      "node": "bauhaus",
+      "title": "Bauhaus building, Dessau",
+      "article": null
+    },
+    {
+      "node": "modarch",
+      "title": "Villa Savoye",
+      "article": "Villa Savoye",
+      "url": "https://en.wikipedia.org/wiki/Villa_Savoye",
+      "opening": "Villa Savoye (French pronunciation: [savwa]) is a modernist villa and gatelodge in Poissy, on the outskirts of Paris, France. It was designed by the Swiss-Frenc"
+    },
+    {
+      "node": "modarch",
+      "title": "Barcelona Pavilion",
+      "article": "Barcelona Pavilion",
+      "url": "https://en.wikipedia.org/wiki/Barcelona_Pavilion",
+      "opening": "The Barcelona Pavilion (Catalan: Pavelló alemany; Spanish: Pabellón alemán; \"German Pavilion\") is a structure designed by Ludwig Mies van der Rohe and Lilly Rei"
+    },
+    {
+      "node": "nongeo",
+      "title": "Painting",
+      "article": null
+    },
+    {
+      "node": "nongeo",
+      "title": "Human Concretion",
+      "article": null
+    },
+    {
+      "node": "geo",
+      "title": "Column",
+      "article": null
+    },
+    {
+      "node": "geo",
+      "title": "Composition with Red, Blue and Yellow",
+      "article": "Composition with Red, Blue and Yellow",
+      "url": "https://en.wikipedia.org/wiki/Composition_with_Red,_Blue_and_Yellow",
+      "opening": "Composition with Red, Blue and Yellow is an oil on canvas painting by Piet Mondrian, from 1930."
+    },
+    {
+      "node": "abex",
+      "title": "Autumn Rhythm (Number 30)",
+      "article": "Autumn Rhythm (Number 30)",
+      "url": "https://en.wikipedia.org/wiki/Autumn_Rhythm_(Number_30)",
+      "opening": "Autumn Rhythm (Number 30) is a 1950 abstract expressionist painting by American artist Jackson Pollock in the collection of the Metropolitan Museum of Art in Ne"
+    },
+    {
+      "node": "abex",
+      "title": "Woman I",
+      "article": "Woman I",
+      "url": "https://en.wikipedia.org/wiki/Woman_I",
+      "opening": "Woman I is a 1950 abstract expressionist painting by American artist Willem de Kooning. The work is in the collection of the Museum of Modern Art, in New York."
+    },
+    {
+      "node": "abex",
+      "title": "The Seasons",
+      "article": null
+    },
+    {
+      "node": "colorfield",
+      "title": "Vir Heroicus Sublimis",
+      "article": "Vir Heroicus Sublimis",
+      "url": "https://en.wikipedia.org/wiki/Vir_Heroicus_Sublimis",
+      "opening": "Vir Heroicus Sublimis is a 1951 painting by Barnett Newman, an American painter who was a key part of the abstract expressionist movement. Vir Heroicus Sublimis"
+    },
+    {
+      "node": "colorfield",
+      "title": "Mountains and Sea",
+      "article": "Mountains and Sea",
+      "url": "https://en.wikipedia.org/wiki/Mountains_and_Sea",
+      "opening": "Mountains and Sea is a 1952 painting by American abstract expressionist painter Helen Frankenthaler. Painted when Frankenthaler was 23 years old, it was her fi"
+    },
+    {
+      "node": "colorfield",
+      "title": "No. 61 (Rust and Blue)",
+      "article": "No. 61 (Rust and Blue)",
+      "url": "https://en.wikipedia.org/wiki/No._61_(Rust_and_Blue)",
+      "opening": "No. 61 (Rust and Blue) is a 1953 painting by the Russian-American Abstract expressionist artist Mark Rothko. The work was first exhibited at the Museum of Moder"
+    },
+    {
+      "node": "gutai",
+      "title": "Challenging Mud",
+      "article": null
+    },
+    {
+      "node": "gutai",
+      "title": "Electric Dress",
+      "article": null
+    },
+    {
+      "node": "gutai",
+      "title": "Passing Through",
+      "article": null
+    },
+    {
+      "node": "neodada",
+      "title": "Flag",
+      "article": "Flag (painting)",
+      "url": "https://en.wikipedia.org/wiki/Flag_(painting)",
+      "opening": "Flag is an encaustic painting by the American artist Jasper Johns. It was created in 1954–1955, when Johns was 24, two years after he was discharged from the U."
+    },
+    {
+      "node": "neodada",
+      "title": "Monogram",
+      "article": "Monogram (artwork)",
+      "url": "https://en.wikipedia.org/wiki/Monogram_(artwork)",
+      "opening": "Monogram is a combine by American artist Robert Rauschenberg, made between 1955 and 1959. It consists of a stuffed Angora goat with its midsection passing throu"
+    },
+    {
+      "node": "neodada",
+      "title": "18 Happenings in 6 Parts",
+      "article": null
+    },
+    {
+      "node": "opkinetic",
+      "title": "Movement in Squares",
+      "article": null
+    },
+    {
+      "node": "opkinetic",
+      "title": "Physichromie series",
+      "article": null
+    },
+    {
+      "node": "opkinetic",
+      "title": "Penetrables",
+      "article": null
+    },
+    {
+      "node": "neoconcrete",
+      "title": "Bichos",
+      "article": null
+    },
+    {
+      "node": "neoconcrete",
+      "title": "Parangolés",
+      "article": null
+    },
+    {
+      "node": "neoconcrete",
+      "title": "Divisor",
+      "article": null
+    },
+    {
+      "node": "pop",
+      "title": "Just what is it that makes today's homes so different, so appealing?",
+      "article": "Just what is it that makes today's homes so different, so appealing?",
+      "url": "https://en.wikipedia.org/wiki/Just_what_is_it_that_makes_today%27s_homes_so_different,_so_appealing%3F",
+      "opening": "Just what is it that makes today's homes so different, so appealing? is a 1956 collage by English artist Richard Hamilton. It measures 10.25 in (260 mm) × 9.75 "
+    },
+    {
+      "node": "pop",
+      "title": "Campbell's Soup Cans",
+      "article": "Campbell's Soup Cans",
+      "url": "https://en.wikipedia.org/wiki/Campbell%27s_Soup_Cans",
+      "opening": "Campbell's Soup Cans is a series of 32 paintings produced by American artist Andy Warhol between 1961 and 1962. Each painting depicts a different variety of Cam"
+    },
+    {
+      "node": "pop",
+      "title": "Whaam!",
+      "article": "Whaam!",
+      "url": "https://en.wikipedia.org/wiki/Whaam!",
+      "opening": "Whaam! is a 1963 diptych painting by the American artist Roy Lichtenstein. It is one of the best-known works of pop art, and among Lichtenstein's most important"
+    },
+    {
+      "node": "performance",
+      "title": "Cut Piece",
+      "article": "Cut Piece 1964",
+      "url": "https://en.wikipedia.org/wiki/Cut_Piece_1964",
+      "opening": "Cut Piece 1964 is a piece of performance art and participatory work conceived of and first performed by Japanese-American multimedia avant-garde artist, musicia"
+    },
+    {
+      "node": "performance",
+      "title": "I Like America and America Likes Me",
+      "article": "I Like America and America Likes Me",
+      "url": "https://en.wikipedia.org/wiki/I_Like_America_and_America_Likes_Me",
+      "opening": "I Like America and America Likes Me (also known as Coyote) was an artistic action staged by German avant-garde artist Joseph Beuys in May 1974, during which he "
+    },
+    {
+      "node": "performance",
+      "title": "Rhythm 0",
+      "article": "Rhythm 0",
+      "url": "https://en.wikipedia.org/wiki/Rhythm_0",
+      "opening": "Rhythm 0 was a six-hour-long endurance art performance by the Serbian performance artist Marina Abramović performed in the Galleria Studio Morra in Naples in 19"
+    },
+    {
+      "node": "minimalism",
+      "title": "\"monument\" for V. Tatlin",
+      "article": null
+    },
+    {
+      "node": "minimalism",
+      "title": "Equivalent VIII",
+      "article": "Equivalent VIII",
+      "url": "https://en.wikipedia.org/wiki/Equivalent_VIII",
+      "opening": "Equivalent VIII, 1966, 120 Firebricks, 5 by 27 by 90+1⁄4 inches (130 mm × 690 mm × 2,290 mm), occasionally referred to as The Bricks, is the last of a series of"
+    },
+    {
+      "node": "minimalism",
+      "title": "Untitled (Stack)",
+      "article": null
+    },
+    {
+      "node": "video",
+      "title": "TV Buddha",
+      "article": "TV Buddha",
+      "url": "https://en.wikipedia.org/wiki/TV_Buddha",
+      "opening": "TV Buddha is a video sculpture by Nam June Paik first produced in 1974, but exists in multiple versions. In the work, a Buddha statue watches an image of itsel"
+    },
+    {
+      "node": "video",
+      "title": "(Des)Ordres",
+      "article": null
+    },
+    {
+      "node": "video",
+      "title": "Electronic Superhighway",
+      "article": "Electronic Superhighway: Continental U.S., Alaska, Hawaii",
+      "url": "https://en.wikipedia.org/wiki/Electronic_Superhighway:_Continental_U.S.,_Alaska,_Hawaii",
+      "opening": "Electronic Superhighway: Continental U.S., Alaska, Hawaii, commonly referred to as Electronic Superhighway, is an art installation created by Nam June Paik in 1"
+    },
+    {
+      "node": "conceptual",
+      "title": "One and Three Chairs",
+      "article": "One and Three Chairs",
+      "url": "https://en.wikipedia.org/wiki/One_and_Three_Chairs",
+      "opening": "One and Three Chairs, is a conceptual work by Joseph Kosuth, from 1965. An example of conceptual art, the piece consists of a chair, a photograph of the chair, "
+    },
+    {
+      "node": "conceptual",
+      "title": "Date Paintings (Today series)",
+      "article": null
+    },
+    {
+      "node": "conceptual",
+      "title": "Wall Drawings",
+      "article": null
+    },
+    {
+      "node": "feminist",
+      "title": "The Dinner Party",
+      "article": "The Dinner Party",
+      "url": "https://en.wikipedia.org/wiki/The_Dinner_Party",
+      "opening": "The Dinner Party is an installation artwork by American feminist artist Judy Chicago. There are 39 elaborate place settings on a triangular table for 39 mythica"
+    },
+    {
+      "node": "feminist",
+      "title": "Post-Partum Document",
+      "article": null
+    },
+    {
+      "node": "feminist",
+      "title": "Do Women Have to Be Naked to Get into the Met. Museum?",
+      "article": null
+    },
+    {
+      "node": "landart",
+      "title": "Spiral Jetty",
+      "article": "Spiral Jetty",
+      "url": "https://en.wikipedia.org/wiki/Spiral_Jetty",
+      "opening": "Spiral Jetty is a work of land art constructed in April 1970 that is considered to be the most important work by American sculptor Robert Smithson. Smithson doc"
+    },
+    {
+      "node": "landart",
+      "title": "Sun Tunnels",
+      "article": null
+    },
+    {
+      "node": "landart",
+      "title": "The Lightning Field",
+      "article": "The Lightning Field",
+      "url": "https://en.wikipedia.org/wiki/The_Lightning_Field",
+      "opening": "The Lightning Field (1977) is a land art work in Catron County, New Mexico, by sculptor Walter De Maria. It consists of 400 stainless steel poles with solid, po"
+    },
+    {
+      "node": "street",
+      "title": "Subway drawings",
+      "article": null
+    },
+    {
+      "node": "street",
+      "title": "Crack Is Wack",
+      "article": "Crack Is Wack",
+      "url": "https://en.wikipedia.org/wiki/Crack_Is_Wack",
+      "opening": "Crack Is Wack is a mural created in 1986 by American artist and social activist Keith Haring. Located near the Harlem River Drive in the East Harlem neighborhoo"
+    },
+    {
+      "node": "street",
+      "title": "Girl with Balloon",
+      "article": "Girl with Balloon",
+      "url": "https://en.wikipedia.org/wiki/Girl_with_Balloon",
+      "opening": "Girl with Balloon (also, Balloon Girl or Girl and Balloon) is a series of stencil murals around London by the graffiti artist Banksy, started in 2002. They depi"
+    },
+    {
+      "node": "pictures",
+      "title": "Untitled Film Stills",
+      "article": "Untitled Film Stills",
+      "url": "https://en.wikipedia.org/wiki/Untitled_Film_Stills",
+      "opening": "Untitled Film Stills is a series of black and white photographs by American visual artist Cindy Sherman predominantly made between 1977 and 1980, which gained h"
+    },
+    {
+      "node": "pictures",
+      "title": "After Walker Evans",
+      "article": null
+    },
+    {
+      "node": "pictures",
+      "title": "Untitled (Your body is a battleground)",
+      "article": null
+    },
+    {
+      "node": "neoexp",
+      "title": "Untitled (Skull)",
+      "article": null
+    },
+    {
+      "node": "neoexp",
+      "title": "Margarethe",
+      "article": null
+    },
+    {
+      "node": "yba",
+      "title": "The Physical Impossibility of Death in the Mind of Someone Living",
+      "article": "The Physical Impossibility of Death in the Mind of Someone Living",
+      "url": "https://en.wikipedia.org/wiki/The_Physical_Impossibility_of_Death_in_the_Mind_of_Someone_Living",
+      "opening": "The Physical Impossibility of Death in the Mind of Someone Living is an artwork created in 1991 by Damien Hirst, an English artist and a leading member of the \""
+    },
+    {
+      "node": "yba",
+      "title": "House",
+      "article": "House (sculpture)",
+      "url": "https://en.wikipedia.org/wiki/House_(sculpture)",
+      "opening": "House was a temporary public sculpture by British artist Rachel Whiteread, on Grove Road, Bethnal Green, in the London Borough of Tower Hamlets. It was complete"
+    },
+    {
+      "node": "yba",
+      "title": "My Bed",
+      "article": "My Bed",
+      "url": "https://en.wikipedia.org/wiki/My_Bed",
+      "opening": "My Bed is a raw installation by the British artist Tracey Emin. The work consists of her bed with bedroom objects in a disheveled state. First created in 1998, "
+    },
+    {
+      "node": "global",
+      "title": "Past Times",
+      "article": "Past Times (painting)",
+      "url": "https://en.wikipedia.org/wiki/Past_Times_(painting)",
+      "opening": "Past Times is a 1997 painting by Kerry James Marshall. It is made with acrylic paint with collage on canvas and measures 9 ft. 6 in. × 13 ft. (289.6 × 396.2 cm)"
+    },
+    {
+      "node": "global",
+      "title": "Shibboleth",
+      "article": "Shibboleth (artwork)",
+      "url": "https://en.wikipedia.org/wiki/Shibboleth_(artwork)",
+      "opening": "Shibboleth was the title of a temporary art installation placed by the Colombian artist Doris Salcedo in the Tate Modern in 2007. The work took the form of a lo"
+    },
+    {
+      "node": "global",
+      "title": "Sunflower Seeds",
+      "article": "Sunflower Seeds (artwork)",
+      "url": "https://en.wikipedia.org/wiki/Sunflower_Seeds_(artwork)",
+      "opening": "Kui Hua Zi (Sunflower Seeds) is an art installation created by contemporary artist and political activist Ai Weiwei. It was first exhibited at the Tate Modern a"
+    },
+    {
+      "node": "relational",
+      "title": "\"Untitled\" (Portrait of Ross in L.A.)",
+      "article": null
+    },
+    {
+      "node": "relational",
+      "title": "Untitled (Free)",
+      "article": null
+    },
+    {
+      "node": "relational",
+      "title": "Dorchester Projects",
+      "article": null
+    },
+    {
+      "node": "netart",
+      "title": "wwwwwwwww.jodi.org",
+      "article": null
+    },
+    {
+      "node": "netart",
+      "title": "My Boyfriend Came Back from the War",
+      "article": "My Boyfriend Came Back from the War",
+      "url": "https://en.wikipedia.org/wiki/My_Boyfriend_Came_Back_from_the_War",
+      "opening": "My Boyfriend Came Back From the War is a browser-based internet artwork created in 1996 by Russian artist Olia Lialina."
+    },
+    {
+      "node": "netart",
+      "title": "Super Mario Clouds",
+      "article": "Super Mario Clouds",
+      "url": "https://en.wikipedia.org/wiki/Super_Mario_Clouds",
+      "opening": "Super Mario Clouds is a 2002 multi-channel video installation artwork by Cory Arcangel that displays a modified version of the video game Super Mario Bros. in w"
+    },
+    {
+      "node": "postinternet",
+      "title": "Factory of the Sun",
+      "article": null
+    },
+    {
+      "node": "postinternet",
+      "title": "A Family Finds Entertainment",
+      "article": "A Family Finds Entertainment",
+      "url": "https://en.wikipedia.org/wiki/A_Family_Finds_Entertainment",
+      "opening": "A Family Finds Entertainment is a 2004 video artwork by Ryan Trecartin, known for launching his career as a filmmaker. The video, shot in a frenetic, self-consc"
+    },
+    {
+      "node": "immersive",
+      "title": "Infinity Mirror Room – Phalli's Field",
+      "article": null
+    },
+    {
+      "node": "immersive",
+      "title": "The Weather Project",
+      "article": null
+    },
+    {
+      "node": "immersive",
+      "title": "teamLab Borderless",
+      "article": null
+    },
+    {
+      "node": "ai",
+      "title": "Portrait of Edmond de Belamy",
+      "article": "Edmond de Belamy",
+      "url": "https://en.wikipedia.org/wiki/Edmond_de_Belamy",
+      "opening": "Edmond de Belamy, sometimes referred to as Portrait of Edmond de Belamy, is a generative adversarial network (GAN) portrait painting constructed by Paris-based "
+    },
+    {
+      "node": "ai",
+      "title": "Unsupervised",
+      "article": null
+    },
+    {
+      "node": "ai",
+      "title": "Machine Dreams: Rainforest",
+      "article": null
+    },
+    {
+      "node": "nft",
+      "title": "CryptoPunks",
+      "article": "CryptoPunks",
+      "url": "https://en.wikipedia.org/wiki/CryptoPunks",
+      "opening": "CryptoPunks is a non-fungible token (NFT) collection on the Ethereum blockchain. The project was launched in June 2017 by the Larva Labs studio, a two-person te"
+    },
+    {
+      "node": "nft",
+      "title": "Everydays: The First 5000 Days",
+      "article": "Everydays: the First 5000 Days",
+      "url": "https://en.wikipedia.org/wiki/Everydays:_the_First_5000_Days",
+      "opening": "Everydays: the First 5000 Days is a digital work of art created by Mike Winkelmann, known professionally as Beeple. The work is a collage of 5000 digital images"
+    },
+    {
+      "node": "nft",
+      "title": "Fidenza",
+      "article": null
+    }
+  ]
+}
