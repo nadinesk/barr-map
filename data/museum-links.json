@@ -1,0 +1,551 @@
+{
+  "note": "Hand-checked by people, not written by a script. Where a work is held by a museum, the link goes to that museum's own page. Works with no single holder have a note instead. Check a claim before changing it; add the source to NOTES.md.",
+  "checked": "2026-11-30",
+  "links": [
+    {
+      "node": "abex",
+      "title": "Woman I",
+      "status": "held",
+      "holder": "The Museum of Modern Art, New York",
+      "url": "https://www.moma.org/collection/works/79810",
+      "checked": "Site blocks scripted checks; URL and title confirmed from the museum's own search-indexed page, 30 Nov 2026"
+    },
+    {
+      "node": "abex",
+      "title": "The Seasons",
+      "status": "held",
+      "holder": "Whitney Museum of American Art, New York",
+      "url": "https://whitney.org/collection/works/6153",
+      "checked": "Page loaded and title checked, 30 Nov 2026"
+    },
+    {
+      "node": "colorfield",
+      "title": "Vir Heroicus Sublimis",
+      "status": "held",
+      "holder": "The Museum of Modern Art, New York",
+      "url": "https://www.moma.org/collection/works/79250",
+      "checked": "Site blocks scripted checks; URL and title confirmed from the museum's own search-indexed page, 30 Nov 2026"
+    },
+    {
+      "node": "colorfield",
+      "title": "Mountains and Sea",
+      "status": "held",
+      "holder": "National Gallery of Art, Washington",
+      "url": "https://www.nga.gov/node/856101",
+      "note": "On long-term loan from the Helen Frankenthaler Foundation.",
+      "checked": "Site blocks scripted checks; URL and title confirmed from the museum's own search-indexed page, 30 Nov 2026"
+    },
+    {
+      "node": "colorfield",
+      "title": "No. 61 (Rust and Blue)",
+      "status": "held",
+      "holder": "The Museum of Contemporary Art, Los Angeles",
+      "url": "https://www.moca.org/collection/work/no-61-rust-and-blue-brown-blue-brown-on-blue",
+      "checked": "Page loaded and title checked, 30 Nov 2026"
+    },
+    {
+      "node": "gutai",
+      "title": "Challenging Mud",
+      "status": "none",
+      "holder": null,
+      "url": null,
+      "note": "A performance (1955), known through photographs."
+    },
+    {
+      "node": "gutai",
+      "title": "Electric Dress",
+      "status": "none",
+      "holder": null,
+      "url": null,
+      "note": "The 1956 original is lost; a 1986 reconstruction is at the Takamatsu City Museum of Art."
+    },
+    {
+      "node": "gutai",
+      "title": "Passing Through",
+      "status": "none",
+      "holder": null,
+      "url": null,
+      "note": "A performance (1956), known through photographs."
+    },
+    {
+      "node": "neodada",
+      "title": "Flag",
+      "status": "held",
+      "holder": "The Museum of Modern Art, New York",
+      "url": "https://www.moma.org/collection/works/78805",
+      "checked": "Site blocks scripted checks; URL and title confirmed from the museum's own search-indexed page, 30 Nov 2026"
+    },
+    {
+      "node": "neodada",
+      "title": "Monogram",
+      "status": "held",
+      "holder": "Moderna Museet, Stockholm",
+      "url": "https://sis.modernamuseet.se/en/objects/1325/monogram",
+      "checked": "Page loaded and title checked, 30 Nov 2026"
+    },
+    {
+      "node": "neodada",
+      "title": "18 Happenings in 6 Parts",
+      "status": "none",
+      "holder": null,
+      "url": null,
+      "note": "A live event (1959), known through photographs and scores."
+    },
+    {
+      "node": "opkinetic",
+      "title": "Movement in Squares",
+      "status": "held",
+      "holder": "Arts Council Collection, London",
+      "url": "https://artscouncilcollection.org.uk/artwork/movement-squares",
+      "checked": "Page loaded and title checked, 30 Nov 2026"
+    },
+    {
+      "node": "opkinetic",
+      "title": "Physichromie series",
+      "status": "none",
+      "holder": null,
+      "url": null,
+      "note": "A series of works rather than a single object."
+    },
+    {
+      "node": "opkinetic",
+      "title": "Penetrables",
+      "status": "none",
+      "holder": null,
+      "url": null,
+      "note": "A series of works rather than a single object."
+    },
+    {
+      "node": "neoconcrete",
+      "title": "Bichos",
+      "status": "none",
+      "holder": null,
+      "url": null,
+      "note": "A series of works rather than a single object."
+    },
+    {
+      "node": "neoconcrete",
+      "title": "Parangolés",
+      "status": "none",
+      "holder": null,
+      "url": null,
+      "note": "A series of works rather than a single object."
+    },
+    {
+      "node": "neoconcrete",
+      "title": "Divisor",
+      "status": "none",
+      "holder": null,
+      "url": null,
+      "note": "A participatory performance (1968)."
+    },
+    {
+      "node": "pop",
+      "title": "Just what is it that makes today's homes so different, so appealing?",
+      "status": "none",
+      "holder": null,
+      "url": null,
+      "note": "Holder unclear: listed both as Kunsthalle Tübingen and as a private collection."
+    },
+    {
+      "node": "pop",
+      "title": "Campbell's Soup Cans",
+      "status": "held",
+      "holder": "The Museum of Modern Art, New York",
+      "url": "https://www.moma.org/collection/works/79809",
+      "checked": "Site blocks scripted checks; URL and title confirmed from the museum's own search-indexed page, 30 Nov 2026"
+    },
+    {
+      "node": "pop",
+      "title": "Whaam!",
+      "status": "held",
+      "holder": "Tate, London",
+      "url": "https://www.tate.org.uk/art/artworks/lichtenstein-whaam-t00897",
+      "checked": "Page loaded and title checked, 30 Nov 2026"
+    },
+    {
+      "node": "performance",
+      "title": "Cut Piece",
+      "status": "none",
+      "holder": null,
+      "url": null,
+      "note": "A performance (1964), known through film and photographs."
+    },
+    {
+      "node": "performance",
+      "title": "I Like America and America Likes Me",
+      "status": "none",
+      "holder": null,
+      "url": null,
+      "note": "A performance (1974), known through film and photographs."
+    },
+    {
+      "node": "performance",
+      "title": "Rhythm 0",
+      "status": "none",
+      "holder": null,
+      "url": null,
+      "note": "A performance (1974), known through photographs."
+    },
+    {
+      "node": "minimalism",
+      "title": "Equivalent VIII",
+      "status": "held",
+      "holder": "Tate, London",
+      "url": "https://www.tate.org.uk/art/artworks/andre-equivalent-viii-t01534",
+      "checked": "Page loaded and title checked, 30 Nov 2026"
+    },
+    {
+      "node": "minimalism",
+      "title": "Untitled (Stack)",
+      "status": "held",
+      "holder": "The Museum of Modern Art, New York",
+      "url": "https://www.moma.org/collection/works/81324",
+      "note": "MoMA catalogues it as Untitled (1967), a stack of twelve units.",
+      "checked": "Site blocks scripted checks; URL and title confirmed from the museum's own search-indexed page, 30 Nov 2026"
+    },
+    {
+      "node": "video",
+      "title": "TV Buddha",
+      "status": "held",
+      "holder": "Stedelijk Museum Amsterdam",
+      "url": "https://stedelijk.nl/en/collection/1545-nam-june-paik-tv-buddha",
+      "note": "Paik made several versions; the Stedelijk bought this one in 1977.",
+      "checked": "Site blocks scripted checks; URL and title confirmed from the museum's own search-indexed page, 30 Nov 2026"
+    },
+    {
+      "node": "video",
+      "title": "(Des)Ordres",
+      "status": "held",
+      "holder": "Victoria and Albert Museum, London",
+      "url": "https://collections.vam.ac.uk/item/O1193781/desordres-drawing-vera-molnar",
+      "note": "One plotter drawing from the series.",
+      "checked": "Page loaded and title checked, 30 Nov 2026"
+    },
+    {
+      "node": "video",
+      "title": "Electronic Superhighway",
+      "status": "held",
+      "holder": "Smithsonian American Art Museum, Washington",
+      "url": "https://americanart.si.edu/artwork/electronic-superhighway-continental-us-alaska-hawaii-71478",
+      "checked": "Page loaded and title checked, 30 Nov 2026"
+    },
+    {
+      "node": "conceptual",
+      "title": "One and Three Chairs",
+      "status": "held",
+      "holder": "The Museum of Modern Art, New York",
+      "url": "https://www.moma.org/collection/works/81435",
+      "checked": "Site blocks scripted checks; URL and title confirmed from the museum's own search-indexed page, 30 Nov 2026"
+    },
+    {
+      "node": "conceptual",
+      "title": "Date Paintings (Today series)",
+      "status": "none",
+      "holder": null,
+      "url": null,
+      "note": "A series of works rather than a single object."
+    },
+    {
+      "node": "conceptual",
+      "title": "Wall Drawings",
+      "status": "none",
+      "holder": null,
+      "url": null,
+      "note": "A series of works rather than a single object."
+    },
+    {
+      "node": "feminist",
+      "title": "The Dinner Party",
+      "status": "held",
+      "holder": "Brooklyn Museum, New York",
+      "url": "https://www.brooklynmuseum.org/objects/5167",
+      "checked": "Site blocks scripted checks; URL and title confirmed from the museum's own search-indexed page, 30 Nov 2026"
+    },
+    {
+      "node": "feminist",
+      "title": "Post-Partum Document",
+      "status": "none",
+      "holder": null,
+      "url": null,
+      "note": "Its sections are split between several museums, including Tate, MoMA and the Arts Council Collection."
+    },
+    {
+      "node": "feminist",
+      "title": "Do Women Have to Be Naked to Get into the Met. Museum?",
+      "status": "none",
+      "holder": null,
+      "url": null,
+      "note": "A poster, printed in many copies."
+    },
+    {
+      "node": "landart",
+      "title": "Spiral Jetty",
+      "status": "held",
+      "holder": "Dia Art Foundation",
+      "url": "https://www.diaart.org/visit/visit-our-locations-sites/robert-smithson-spiral-jetty",
+      "note": "In the Great Salt Lake, Utah; open to visit.",
+      "checked": "Page loaded and title checked, 30 Nov 2026"
+    },
+    {
+      "node": "landart",
+      "title": "Sun Tunnels",
+      "status": "held",
+      "holder": "Dia Art Foundation",
+      "url": "https://www.diaart.org/visit/visit-our-locations-sites/nancy-holt-sun-tunnels",
+      "note": "In the Great Basin Desert, Utah; open to visit.",
+      "checked": "Page loaded and title checked, 30 Nov 2026"
+    },
+    {
+      "node": "landart",
+      "title": "The Lightning Field",
+      "status": "held",
+      "holder": "Dia Art Foundation",
+      "url": "https://www.diaart.org/visit/visit-our-locations-sites/walter-de-maria-the-lightning-field",
+      "note": "In western New Mexico; visits by reservation.",
+      "checked": "Page loaded and title checked, 30 Nov 2026"
+    },
+    {
+      "node": "street",
+      "title": "Subway drawings",
+      "status": "none",
+      "holder": null,
+      "url": null,
+      "note": "Chalk drawings made on blank subway advertising panels."
+    },
+    {
+      "node": "street",
+      "title": "Crack Is Wack",
+      "status": "none",
+      "holder": null,
+      "url": null,
+      "note": "A public mural on a handball court in Harlem, New York."
+    },
+    {
+      "node": "street",
+      "title": "Girl with Balloon",
+      "status": "none",
+      "holder": null,
+      "url": null,
+      "note": "A street mural in London, since removed."
+    },
+    {
+      "node": "pictures",
+      "title": "Untitled Film Stills",
+      "status": "held",
+      "holder": "The Museum of Modern Art, New York",
+      "url": "https://www.moma.org/collection/works/56510",
+      "note": "MoMA holds all 69 photographs; the link goes to #1.",
+      "checked": "Site blocks scripted checks; URL and title confirmed from the museum's own search-indexed page, 30 Nov 2026"
+    },
+    {
+      "node": "pictures",
+      "title": "Untitled (Your body is a battleground)",
+      "status": "held",
+      "holder": "The Broad, Los Angeles",
+      "url": "https://www.thebroad.org/art/barbara-kruger/untitled-your-body-battleground",
+      "checked": "Page loaded and title checked, 30 Nov 2026"
+    },
+    {
+      "node": "neoexp",
+      "title": "Untitled (Skull)",
+      "status": "held",
+      "holder": "The Broad, Los Angeles",
+      "url": "https://www.thebroad.org/art/jean-michel-basquiat/untitled",
+      "note": "The Broad catalogues it as Untitled (1981).",
+      "checked": "Page loaded and title checked, 30 Nov 2026"
+    },
+    {
+      "node": "neoexp",
+      "title": "Margarethe",
+      "status": "held",
+      "holder": "SFMOMA, San Francisco",
+      "url": "https://www.sfmoma.org/artwork/FC.595/",
+      "note": "Doris and Donald Fisher Collection at SFMOMA. Kiefer made many works on this theme.",
+      "checked": "Page loaded and title checked, 30 Nov 2026"
+    },
+    {
+      "node": "yba",
+      "title": "The Physical Impossibility of Death in the Mind of Someone Living",
+      "status": "none",
+      "holder": null,
+      "url": null,
+      "note": "Private collection (Steven A. Cohen)."
+    },
+    {
+      "node": "yba",
+      "title": "House",
+      "status": "none",
+      "holder": null,
+      "url": null,
+      "note": "A concrete cast of a London house, demolished in 1994."
+    },
+    {
+      "node": "yba",
+      "title": "My Bed",
+      "status": "none",
+      "holder": null,
+      "url": null,
+      "note": "Private collection; lent to Tate from 2014."
+    },
+    {
+      "node": "global",
+      "title": "Past Times",
+      "status": "none",
+      "holder": null,
+      "url": null,
+      "note": "Private collection (bought by Sean Combs in 2018)."
+    },
+    {
+      "node": "global",
+      "title": "Shibboleth",
+      "status": "none",
+      "holder": null,
+      "url": null,
+      "note": "A crack cut into the floor of Tate Modern's Turbine Hall in 2007, later filled in."
+    },
+    {
+      "node": "global",
+      "title": "Sunflower Seeds",
+      "status": "held",
+      "holder": "Tate, London",
+      "url": "https://www.tate.org.uk/press/press-releases/tate-acquires-ai-weiweis-sculpture-sunflower-seeds",
+      "note": "Tate holds about a tenth of the seeds; the link goes to its acquisition notice.",
+      "checked": "Page loaded and title checked, 30 Nov 2026"
+    },
+    {
+      "node": "relational",
+      "title": "Untitled (Free)",
+      "status": "held",
+      "holder": "The Museum of Modern Art, New York",
+      "url": "https://www.moma.org/collection/works/147206",
+      "note": "MoMA title: untitled (free/still).",
+      "checked": "Site blocks scripted checks; URL and title confirmed from the museum's own search-indexed page, 30 Nov 2026"
+    },
+    {
+      "node": "relational",
+      "title": "Dorchester Projects",
+      "status": "none",
+      "holder": null,
+      "url": null,
+      "note": "Buildings on Chicago's South Side, run as a cultural space."
+    },
+    {
+      "node": "netart",
+      "title": "wwwwwwwww.jodi.org",
+      "status": "online",
+      "holder": null,
+      "url": "http://wwwwwwwww.jodi.org/",
+      "note": "Still online at its original address.",
+      "checked": "Page loaded and title checked, 30 Nov 2026"
+    },
+    {
+      "node": "netart",
+      "title": "My Boyfriend Came Back from the War",
+      "status": "online",
+      "holder": null,
+      "url": "http://www.teleportacia.org/war/",
+      "note": "Still online at its original address.",
+      "checked": "Page loaded and title checked, 30 Nov 2026"
+    },
+    {
+      "node": "netart",
+      "title": "Super Mario Clouds",
+      "status": "held",
+      "holder": "Whitney Museum of American Art, New York",
+      "url": "https://whitney.org/collection/works/20588",
+      "note": "One of five editions.",
+      "checked": "Page loaded and title checked, 30 Nov 2026"
+    },
+    {
+      "node": "postinternet",
+      "title": "Factory of the Sun",
+      "status": "held",
+      "holder": "Museum of Contemporary Art Chicago",
+      "url": "https://mcachicago.org/art-artists/collection/factory-of-the-sun/",
+      "note": "Owned jointly with the Hammer Museum and the San José Museum of Art.",
+      "checked": "Page loaded and title checked, 30 Nov 2026"
+    },
+    {
+      "node": "postinternet",
+      "title": "A Family Finds Entertainment",
+      "status": "held",
+      "holder": "Whitney Museum of American Art, New York",
+      "url": "https://whitney.org/collection/works/27607",
+      "checked": "Page loaded and title checked, 30 Nov 2026"
+    },
+    {
+      "node": "immersive",
+      "title": "Infinity Mirror Room – Phalli's Field",
+      "status": "none",
+      "holder": null,
+      "url": null,
+      "note": "An installation first shown in New York in 1965."
+    },
+    {
+      "node": "immersive",
+      "title": "The Weather Project",
+      "status": "none",
+      "holder": null,
+      "url": null,
+      "note": "A temporary installation in Tate Modern's Turbine Hall, 2003–04."
+    },
+    {
+      "node": "immersive",
+      "title": "teamLab Borderless",
+      "status": "none",
+      "holder": null,
+      "url": null,
+      "note": "A museum in Tokyo run by teamLab, not a single work."
+    },
+    {
+      "node": "ai",
+      "title": "Portrait of Edmond de Belamy",
+      "status": "none",
+      "holder": null,
+      "url": null,
+      "note": "Sold at Christie's in 2018; privately owned."
+    },
+    {
+      "node": "ai",
+      "title": "Unsupervised",
+      "status": "held",
+      "holder": "The Museum of Modern Art, New York",
+      "url": "https://www.moma.org/collection/works/442077",
+      "note": "MoMA title: Unsupervised — Machine Hallucinations — MoMA.",
+      "checked": "Site blocks scripted checks; URL and title confirmed from the museum's own search-indexed page, 30 Nov 2026"
+    },
+    {
+      "node": "ai",
+      "title": "Machine Dreams: Rainforest",
+      "status": "none",
+      "holder": null,
+      "url": null,
+      "note": "On view at Dataland, Los Angeles, until January 2027."
+    },
+    {
+      "node": "nft",
+      "title": "CryptoPunks",
+      "status": "none",
+      "holder": null,
+      "url": null,
+      "note": "10,000 separate tokens; individual Punks are in museum collections, including LACMA."
+    },
+    {
+      "node": "nft",
+      "title": "Everydays: The First 5000 Days",
+      "status": "none",
+      "holder": null,
+      "url": null,
+      "note": "Sold at Christie's in 2021; privately owned."
+    },
+    {
+      "node": "nft",
+      "title": "Fidenza",
+      "status": "none",
+      "holder": null,
+      "url": null,
+      "note": "999 outputs of one algorithm, mostly privately owned."
+    }
+  ]
+}

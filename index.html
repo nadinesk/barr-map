@@ -113,6 +113,9 @@ const TOUR = nodeData.tour;
 // Optional: museum matches written by scripts/fetch-images.mjs. The map works without it.
 const artData = await fetch('data/artworks.json').then(r=>r.ok?r.json():{works:[]}).catch(()=>({works:[]}));
 const art = new Map(artData.works.filter(a=>a.status==='image'||a.status==='link').map(a=>[a.node+'|'+a.title,a]));
+// Hand-checked holder pages and notes (data/museum-links.json), used where the script found nothing.
+const linkData = await fetch('data/museum-links.json').then(r=>r.ok?r.json():{links:[]}).catch(()=>({links:[]}));
+const held = new Map(linkData.links.map(l=>[l.node+'|'+l.title,l]));
 // One public-domain picture per node (a listed work, or another work by a listed artist).
 const reps = new Map((artData.representatives||[]).filter(r=>r.image).map(r=>[r.node,r]));
 const thumb = r => r.image.replace('/full/843,/','/full/240,/'); // AIC IIIF can serve a smaller size; Met URLs pass through
@@ -139,7 +142,7 @@ s += N.map(n=>{let g='',lx=n.t==='box'?n.b[0]+n.b[2]/2:n.x;
   if(n.t==='end')g+=`<line x1="${n.x-55}" x2="${n.x+55}" y1="${ly[1]+8}" y2="${ly[1]+8}" stroke="var(--red)" stroke-width="3"/>`;
   g+=n.L.map((t,i)=>`<text class="lbl${n.t==='box'?' boxlbl':''}${n.out?' out':''}" x="${lx}" y="${ly[i]}">${esc(t)}</text>`).join('');
   if(reps.has(n.id)){ // thumbnail inside the arc, or beside a box (shown by the Show pictures toggle)
-    const r=reps.get(n.id), z=n.t==='box'?30:Math.round(Math.min(44,Math.max(26,n.r*0.8)));
+    const r=reps.get(n.id), z=n.t==='arc'?Math.round(Math.min(44,Math.max(26,n.r*0.8))):n.t==='end'?40:30;
     const ix=n.t==='box'?n.b[0]+n.b[2]+4:lx-z/2, iy=n.t==='box'?n.b[1]+n.b[3]/2-z/2:ly[0]-11-z;
     g+=`<image class="mthumb" data-href="${esc(thumb(r))}" x="${ix}" y="${iy}" width="${z}" height="${z}" preserveAspectRatio="xMidYMid slice"><title>${esc(repLabel(r))}. ${esc(r.credit)}</title></image><rect class="mframe" x="${ix}" y="${iy}" width="${z}" height="${z}"/>`;
   }
@@ -167,8 +170,13 @@ function repFigure(id){
 }
 const look = w => 'https://en.wikipedia.org/w/index.php?search='+encodeURIComponent(w[0]+' '+w[1]);
 function workItem(id,w){
-  const a=art.get(id+'|'+w[0]);
-  let h=`<li><a href="${esc(a?a.url:look(w))}" target="_blank" rel="noopener">${esc(w[0])}</a><small>${esc(w[1])}, ${esc(w[2])}</small>`;
+  const a=art.get(id+'|'+w[0]), m=!a&&held.get(id+'|'+w[0]);
+  const href=a?a.url:m&&m.url?m.url:look(w);
+  let h=`<li><a href="${esc(href)}" target="_blank" rel="noopener">${esc(w[0])}</a><small>${esc(w[1])}, ${esc(w[2])}</small>`;
+  if(m){
+    const page=m.url?` <a href="${esc(m.url)}" target="_blank" rel="noopener">${m.status==='online'?'Open the work':'Museum page'}</a>`:'';
+    h+=`<small class="credit">${m.holder?`At ${esc(m.holder)}. `:''}${m.note?esc(m.note):''}${page}</small>`;
+  }
   if(a&&a.status==='image'){
     const label=`${a.museumTitle}, ${a.museumArtist}, ${a.museumDate}`;
     h+=`<a class="pic" href="${esc(a.url)}" target="_blank" rel="noopener"><img src="${esc(a.image)}" alt="${esc(label)}" loading="lazy" decoding="async"></a>

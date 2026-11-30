@@ -54,6 +54,27 @@ are worth a second look. None is changed in the data until someone confirms it.
 9. **Kandinsky and the 1910 Munich Islamic art show** (`neareast`). His visit is
    documented by his review in *Apollon* (October 1910); Matisse also visited.
 
+## Museum links (`data/museum-links.json`, checked 30 November 2026)
+
+10. **Hamilton, *Just what is it that makes today's homes so different, so
+    appealing?*** One record gives Kunsthalle Tübingen as the holder, another a
+    private collection, and the Kunsthalle's site doesn't list it. No link until a
+    holder is confirmed.
+11. **Links not checked by loading the page.** MoMA, the National Gallery of Art, the
+    Stedelijk and the Brooklyn Museum block scripted requests. Those 12 links were
+    confirmed from each museum's own search-indexed page title, not by opening them.
+    Spot-check a few in a browser.
+12. **Tracey Emin, *My Bed*.** Privately owned and lent to Tate in 2014 "for at least
+    ten years". Whether the loan was renewed after 2024 is unconfirmed, so no Tate
+    link.
+13. **Atsuko Tanaka, *Electric Dress*.** The 1956 original is lost. The Takamatsu City
+    Museum of Art holds a 1986 reconstruction, and the Centre Pompidou says the dress
+    is in its collection without saying which version. The note mentions only
+    Takamatsu.
+14. **Series and multiples have no link on purpose:** Physichromies, Penetrables,
+    Bichos, Parangolés, Date Paintings, Wall Drawings, the Guerrilla Girls poster,
+    CryptoPunks. Linking one museum's example could be read as "the" work.
+
 ## Sources
 
 - [Fluxus (Wikipedia)](https://en.wikipedia.org/wiki/Fluxus), [Fluxus 1](https://en.wikipedia.org/wiki/Fluxus_1), [Tate: Fluxus](https://www.tate.org.uk/art/art-terms/fluxus)
