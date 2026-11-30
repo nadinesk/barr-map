@@ -64,18 +64,12 @@ ul.works{list-style:none;padding:0;margin:0;display:grid;gap:8px}
 .works .credit a{font-weight:600;color:var(--ink)}
 .rep{margin:4px 0 14px}.rep img{display:block;width:100%;height:auto;max-height:320px;object-fit:contain;object-position:left;border-radius:4px}
 .rep figcaption{font-size:12.5px;color:var(--muted);margin-top:6px}.rep figcaption a{color:var(--ink);font-weight:600}
-/* PREVIEW layouts */
-.pvbar{font-size:13px;padding:6px max(4vw,16px);background:var(--soft);color:var(--muted)}.pvbar a{color:var(--red)}
-.strip{max-width:1320px;margin:6px auto 0;padding:0 max(4vw,16px)}
-.strip ol{list-style:none;display:flex;gap:10px;overflow-x:auto;padding:4px 2px 12px;margin:0;scroll-snap-type:x proximity}
-.strip li{flex:0 0 132px;scroll-snap-align:start}
-.strip .card{display:flex;flex-direction:column;align-items:stretch;gap:4px;width:100%;height:100%;min-height:0;padding:6px;border-radius:10px;border-width:1px;text-align:left;font-weight:400}
-.strip img,.strip .noimg{width:100%;aspect-ratio:1;object-fit:cover;border-radius:6px;background:var(--soft)}
-.strip .noimg{display:grid;place-items:center;font-size:12px;color:var(--muted);text-align:center;padding:8px;border:1px dashed color-mix(in srgb,var(--ink) 25%,transparent)}
-.strip b{font:700 13px/1.15 Archivo,sans-serif;font-stretch:80%}.strip small{font-size:11.5px;line-height:1.3;color:var(--muted)}
-.strip li.barr{flex:0 0 64px;display:grid;place-items:center;border-left:2px dashed var(--red)}
-.strip li.barr span{writing-mode:vertical-rl;transform:rotate(180deg);font-size:12px;font-weight:600;color:var(--red)}
+.tools{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin:0 0 6px}
+.tools button[aria-pressed=true]{background:var(--ink);border-color:var(--ink);color:var(--bg)}
+.tools span{font-size:13px;color:var(--muted);flex:1;min-width:14ch}
+.mthumb,.mframe{display:none}svg.pics .mthumb,svg.pics .mframe{display:inline}
 .mframe{fill:none;stroke:var(--line);stroke-width:.8}
+#zoom{pointer-events:none}#zoom rect{fill:var(--bg);stroke:var(--line);stroke-width:1}
 .chips.pics .chip{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 12px 0 4px}
 .chips.pics .chip img{width:36px;height:36px;object-fit:cover;border-radius:999px}
 .note{font-size:14px;color:var(--muted);border-top:1px solid color-mix(in srgb,var(--ink) 15%,transparent);margin-top:18px;padding-top:12px}
@@ -104,6 +98,7 @@ ul.works{list-style:none;padding:0;margin:0;display:grid;gap:8px}
 </header>
 <main>
   <div class="stage">
+    <div class="tools"><button id="pics" aria-pressed="false">Show pictures</button><span>Public-domain works from the Art Institute of Chicago and the Met. Most works after about 1930 are still in copyright, so later movements have none.</span></div>
     <div class="wrapsvg"><svg id="map" viewBox="-40 -72 730 1580" role="img" aria-label="Diagram of influences between modern art movements, 1890 to today"></svg></div>
     <p class="hint">Arrows run from influence to outcome. Red boxes are sources outside European painting. Dates on the right are approximate, and the scale is compressed after 1935. On a phone, swipe the diagram sideways.</p>
   </div>
@@ -122,8 +117,7 @@ const art = new Map(artData.works.filter(a=>a.status==='image'||a.status==='link
 const reps = new Map((artData.representatives||[]).filter(r=>r.image).map(r=>[r.node,r]));
 const thumb = r => r.image.replace('/full/843,/','/full/240,/'); // AIC IIIF can serve a smaller size; Met URLs pass through
 const repLabel = r => `${r.title}, ${r.artist}, ${r.date}`;
-// PREVIEW: ?pics=strip | map | chips picks one of three picture layouts to compare.
-const PICS = new URLSearchParams(location.search).get('pics');
+
 const yY = yr => yr<=1935 ? (yr-1890)/45*550+4 : 554+(yr-1935)*10;
 N.forEach(n=>{ if(n.post){ const base=yY(n.yr); n.ly=n.L.map((_,i)=>base+i*12); n.y=base-0.3*n.r; } });
 const byId = Object.fromEntries(N.map(n=>[n.id,n]));
@@ -144,10 +138,10 @@ s += N.map(n=>{let g='',lx=n.t==='box'?n.b[0]+n.b[2]/2:n.x;
   if(n.t==='box')g+=`<rect class="box${n.out?' out':''}" x="${n.b[0]}" y="${n.b[1]}" width="${n.b[2]}" height="${n.b[3]}"/>`;
   if(n.t==='end')g+=`<line x1="${n.x-55}" x2="${n.x+55}" y1="${ly[1]+8}" y2="${ly[1]+8}" stroke="var(--red)" stroke-width="3"/>`;
   g+=n.L.map((t,i)=>`<text class="lbl${n.t==='box'?' boxlbl':''}${n.out?' out':''}" x="${lx}" y="${ly[i]}">${esc(t)}</text>`).join('');
-  if(PICS==='map'&&reps.has(n.id)){ // thumbnail inside the arc, or beside a box
+  if(reps.has(n.id)){ // thumbnail inside the arc, or beside a box (shown by the Show pictures toggle)
     const r=reps.get(n.id), z=n.t==='box'?30:Math.round(Math.min(44,Math.max(26,n.r*0.8)));
     const ix=n.t==='box'?n.b[0]+n.b[2]+4:lx-z/2, iy=n.t==='box'?n.b[1]+n.b[3]/2-z/2:ly[0]-11-z;
-    g+=`<image class="mthumb" href="${esc(thumb(r))}" x="${ix}" y="${iy}" width="${z}" height="${z}" preserveAspectRatio="xMidYMid slice"><title>${esc(repLabel(r))}. ${esc(r.credit)}</title></image><rect class="mframe" x="${ix}" y="${iy}" width="${z}" height="${z}"/>`;
+    g+=`<image class="mthumb" data-href="${esc(thumb(r))}" x="${ix}" y="${iy}" width="${z}" height="${z}" preserveAspectRatio="xMidYMid slice"><title>${esc(repLabel(r))}. ${esc(r.credit)}</title></image><rect class="mframe" x="${ix}" y="${iy}" width="${z}" height="${z}"/>`;
   }
   const hx=n.t==='box'?n.b[0]:lx-55, hy=n.t==='box'?n.b[1]:ly[0]-14, hw=n.t==='box'?n.b[2]:110, hh=n.t==='box'?n.b[3]:(ly[ly.length-1]-ly[0]+22);
   return `<g class="node" tabindex="0" role="button" aria-label="${esc(n.name)}" data-id="${n.id}"><rect class="hit" x="${hx}" y="${hy}" width="${hw}" height="${hh}"/>${g}</g>`}).join('');
@@ -163,8 +157,8 @@ function light(id){
   svg.querySelectorAll('.node').forEach(g=>{g.classList.toggle('lit',lit.has(g.dataset.id));g.classList.toggle('sel',g.dataset.id===id)});
   svg.querySelectorAll('.edge').forEach(p=>{const e=E[p.dataset.i];p.classList.toggle('lit',e[0]===id||e[1]===id)});
 }
-const chipPic = i => PICS==='chips'&&reps.has(i)?`<img src="${esc(thumb(reps.get(i)))}" alt="" loading="lazy" decoding="async">`:'';
-const chips = ids => ids.length?`<div class="chips${PICS==='chips'?' pics':''}">${ids.map(i=>`<button class="chip" data-go="${i}">${chipPic(i)}${esc(byId[i].name)}</button>`).join('')}</div>`:'<p class="when">Nothing on Barr\'s chart</p>';
+const chipPic = i => reps.has(i)?`<img src="${esc(thumb(reps.get(i)))}" alt="" loading="lazy" decoding="async">`:'';
+const chips = ids => ids.length?`<div class="chips pics">${ids.map(i=>`<button class="chip" data-go="${i}">${chipPic(i)}${esc(byId[i].name)}</button>`).join('')}</div>`:'<p class="when">Nothing on Barr\'s chart</p>';
 // A picture for the node itself when it isn't one of the listed works.
 function repFigure(id){
   const r=reps.get(id); if(!r||r.status!=='artist')return '';
@@ -238,20 +232,32 @@ panel.addEventListener('click',e=>{
   if(t.id==='prev'){tourI--;show(TOUR[tourI]);return}
   if(t.dataset.go)pick(t.dataset.go);
 });
-if(PICS==='strip'){ // one picture per node, in tour order
-  const card=id=>{const n=byId[id],r=reps.get(id);
-    return `<li><button class="card" data-go="${id}">${r?`<img src="${esc(thumb(r))}" alt="${esc(repLabel(r))}" loading="lazy" decoding="async">`:`<span class="noimg">${n.post?'In copyright':'No public-domain image'}</span>`}<b>${esc(n.name)}</b><small>${r?esc(`${r.artist}, ${r.date} · ${r.source==='The Metropolitan Museum of Art'?'The Met':'Art Institute of Chicago'}`):esc(n.when)}</small></button></li>`};
-  const i=TOUR.findIndex(id=>byId[id].post);
-  const strip=document.createElement('section');strip.className='strip';strip.setAttribute('aria-label','One work per movement, in tour order');
-  strip.innerHTML=`<ol>${TOUR.slice(0,i).map(card).join('')}<li class="barr"><span>Barr's chart ends here (1936)</span></li>${TOUR.slice(i).map(card).join('')}</ol>`;
-  document.querySelector('main').before(strip);
-  strip.addEventListener('click',e=>{const b=e.target.closest('[data-go]');if(b)pick(b.dataset.go)});
+// Show pictures: thumbnails on the diagram. Images load only once switched on.
+const picsBtn=document.getElementById('pics');
+function setPics(on){
+  picsBtn.setAttribute('aria-pressed',on); picsBtn.textContent=on?'Hide pictures':'Show pictures';
+  svg.classList.toggle('pics',on);
+  if(on)svg.querySelectorAll('image.mthumb[data-href]').forEach(i=>{i.setAttribute('href',i.dataset.href);i.removeAttribute('data-href')});
+  try{localStorage.setItem('barr-pics',on?'1':'0')}catch{}
+  if(!on)zoom(null);
 }
-if(PICS){ // temporary switcher for comparing the three previews
-  const bar=document.createElement('nav');bar.className='pvbar';
-  bar.innerHTML='Preview: '+['strip','map','chips'].map(p=>p===PICS?`<b>${p}</b>`:`<a href="?pics=${p}">${p}</a>`).join(' · ')+' · <a href="./">none</a>';
-  document.body.prepend(bar);
+picsBtn.onclick=()=>setPics(picsBtn.getAttribute('aria-pressed')!=='true');
+// Hover or keyboard focus on a pictured node shows it larger, drawn on top of the diagram.
+const zg=document.createElementNS('http://www.w3.org/2000/svg','g');zg.id='zoom';svg.append(zg);
+function zoom(g){
+  zg.innerHTML='';
+  const t=g&&svg.classList.contains('pics')&&g.querySelector('image.mthumb'); if(!t)return;
+  const x=+t.getAttribute('x'),y=+t.getAttribute('y'),w=+t.getAttribute('width'),Z=140;
+  const zx=Math.max(-36,Math.min(686-Z,x+w/2-Z/2)), zy=y-Z-6<-68?y+w+6:y-Z-6;
+  zg.innerHTML=`<rect x="${zx-3}" y="${zy-3}" width="${Z+6}" height="${Z+6}"/><image href="${t.getAttribute('href')}" x="${zx}" y="${zy}" width="${Z}" height="${Z}" preserveAspectRatio="xMidYMid meet"/>`;
 }
+svg.addEventListener('pointerover',e=>zoom(e.target.closest('.node')));
+svg.addEventListener('pointerleave',()=>zoom(null));
+svg.addEventListener('focusin',e=>zoom(e.target.closest('.node')));
+svg.addEventListener('focusout',()=>zoom(null));
+let saved=null;try{saved=localStorage.getItem('barr-pics')}catch{}
+if(saved==='1')setPics(true);
+if(!reps.size)picsBtn.parentElement.hidden=true; // no artworks.json: no toggle
 intro();
 })().catch(err => {
   document.getElementById("panel").innerHTML = "<p class=\"kind\">Could not load the map data</p><p>"+String(err.message).replace(/[<>&]/g,"")+"</p><p class=\"note\">Open this page through a web server (for example <code>python3 -m http.server</code>), not as a local file.</p>";
