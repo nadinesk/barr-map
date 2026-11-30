@@ -7,7 +7,14 @@
       "title": "The Great Wave off Kanagawa",
       "artist": "Hokusai",
       "date": "c. 1831",
-      "status": "not-found"
+      "status": "image",
+      "source": "Art Institute of Chicago",
+      "url": "https://www.artic.edu/artworks/24645",
+      "museumTitle": "Under the Wave off Kanagawa (Kanagawa oki nami ura), also known as The Great Wave, from the series \"Thirty-Six Views of Mount Fuji (Fugaku sanjūrokkei)\"",
+      "museumArtist": "Katsushika Hokusai",
+      "museumDate": "1830/33",
+      "image": "https://www.artic.edu/iiif/2/b3974542-b9b4-7568-fc4b-966738f61d78/full/843,/0/default.jpg",
+      "credit": "Art Institute of Chicago, public domain"
     },
     {
       "node": "japan",
@@ -1060,12 +1067,12 @@
     {
       "node": "japan",
       "status": "listed",
-      "title": "Sudden Shower over Shin Ohashi Bridge and Atake (Ohashi Atake no yudachi), from the series \"One Hundred Famous Views of Edo (Meisho Edo hyakkei)\"",
-      "artist": "Utagawa Hiroshige",
-      "date": "1857",
+      "title": "Under the Wave off Kanagawa (Kanagawa oki nami ura), also known as The Great Wave, from the series \"Thirty-Six Views of Mount Fuji (Fugaku sanjūrokkei)\"",
+      "artist": "Katsushika Hokusai",
+      "date": "1830/33",
       "source": "Art Institute of Chicago",
-      "url": "https://www.artic.edu/artworks/64447",
-      "image": "https://www.artic.edu/iiif/2/7e3923a9-e254-8d3f-b377-68d86f6083df/full/843,/0/default.jpg",
+      "url": "https://www.artic.edu/artworks/24645",
+      "image": "https://www.artic.edu/iiif/2/b3974542-b9b4-7568-fc4b-966738f61d78/full/843,/0/default.jpg",
       "credit": "Art Institute of Chicago, public domain"
     },
     {
@@ -1246,12 +1253,18 @@
     {
       "node": "nongeo",
       "status": "none",
-      "reason": "no dates to search within"
+      "reason": "no public-domain work by the listed artists found"
     },
     {
       "node": "geo",
-      "status": "none",
-      "reason": "no dates to search within"
+      "status": "artist",
+      "title": "Composition (No. 1) Gray-Red",
+      "artist": "Piet Mondrian",
+      "date": "1935",
+      "source": "Art Institute of Chicago",
+      "url": "https://www.artic.edu/artworks/65821",
+      "image": "https://www.artic.edu/iiif/2/254c654f-354a-0f4f-28b5-8eb01a02e95c/full/843,/0/default.jpg",
+      "credit": "Art Institute of Chicago, public domain"
     },
     {
       "node": "abex",
